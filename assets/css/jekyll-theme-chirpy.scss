@@ -796,6 +796,7 @@
   .sc,
   .dl,
   .sd,
+  .se,
   .ss,
   .sh,
   .si,
@@ -812,7 +813,8 @@
   .il,
   .mo,
   .mx,
-  .l {
+  .l,
+  .ld {
     color: var(--tn-orange);
   }
 
@@ -838,6 +840,17 @@
 
   .gh,
   .gu {
+    font-weight: bold;
+    background-color: transparent;
+  }
+
+  .ge {
+    color: var(--tn-text);
+    font-style: italic;
+  }
+
+  .gs {
+    color: var(--tn-text);
     font-weight: bold;
   }
 

@@ -517,20 +517,16 @@ nav a.active {
   border: 1px solid #d9e2e8;
   border-radius: 12px;
   background: linear-gradient(180deg, #f4f8fc 0%, #f8fbfc 100%);
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
 }
 
 .cloud-tree {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 28px;
-  min-width: 880px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px 36px;
   align-items: stretch;
 
   @include mobile {
     grid-template-columns: 1fr;
-    min-width: 0;
     gap: 30px;
   }
 }
@@ -544,24 +540,77 @@ nav a.active {
   border-radius: 10px;
   background: #ffffff;
   box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
 
-  & + &::before {
-    content: "\2192";
-    position: absolute;
-    top: 50%;
-    left: -23px;
-    transform: translateY(-50%);
-    color: #1d4ed8;
-    font-size: 20px;
-    font-weight: bold;
-    line-height: 1;
+// Snaking 2 x 2 flow: STEP 1 -> STEP 2 on the top row, STEP 3 -> STEP 4 below it.
+.cloud-tree-col.stage-1 {
+  grid-column: 1;
+  grid-row: 1;
+}
 
-    @include mobile {
-      content: "\2193";
-      top: -25px;
-      left: 50%;
-      transform: translateX(-50%);
-    }
+.cloud-tree-col.stage-2 {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.cloud-tree-col.stage-3 {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.cloud-tree-col.stage-4 {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.cloud-tree-col.stage-2::before,
+.cloud-tree-col.stage-3::before,
+.cloud-tree-col.stage-4::before {
+  position: absolute;
+  color: #1d4ed8;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.cloud-tree-col.stage-2::before {
+  content: "\2192";
+  top: 50%;
+  left: -26px;
+  transform: translateY(-50%);
+}
+
+.cloud-tree-col.stage-3::before {
+  content: "\2193";
+  top: -26px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.cloud-tree-col.stage-4::before {
+  content: "\2190";
+  top: 50%;
+  right: -26px;
+  transform: translateY(-50%);
+}
+
+@include mobile {
+  .cloud-tree-col.stage-1,
+  .cloud-tree-col.stage-2,
+  .cloud-tree-col.stage-3,
+  .cloud-tree-col.stage-4 {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .cloud-tree-col.stage-2::before,
+  .cloud-tree-col.stage-3::before,
+  .cloud-tree-col.stage-4::before {
+    content: "\2193";
+    top: -26px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
   }
 }
 

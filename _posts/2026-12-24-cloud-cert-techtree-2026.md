@@ -78,7 +78,7 @@ image: /images/cert-cloud-2026.png
   </div>
 </div>
 
-<p class="cloud-tree-caption">화살표는 권장 학습 순서이며, 공식 필수 선행 조건은 <strong>AZ-305의 AZ-104 취득</strong>과 <strong>CKS의 CKA 합격 이력</strong> 두 가지입니다. 나머지 자격은 선행 자격 없이 바로 응시할 수 있습니다. 좁은 화면에서는 가로로 밀거나 세로 목록으로 이어서 볼 수 있습니다.</p>
+<p class="cloud-tree-caption">화살표는 권장 학습 순서이며, 공식 필수 선행 조건은 <strong>AZ-305의 AZ-104 취득</strong>과 <strong>CKS의 CKA 합격 이력</strong> 두 가지입니다. 나머지 자격은 선행 자격 없이 바로 응시할 수 있습니다. 좁은 화면에서는 STEP 1부터 4까지 세로로 이어서 볼 수 있습니다.</p>
 
 <a id="changes"></a>
 ## 2026년에 코드가 바뀐 시험 — 응시 전 꼭 확인

@@ -559,3 +559,369 @@
   font-size: 0.81rem;
   line-height: 1.55;
 }
+
+/* ============================================================
+   Code blocks — Tokyo Night (dark, fixed on light & dark themes)
+   Scope: multi-line code blocks only (div.highlighter-rouge).
+   Inline `code.highlighter-rouge` keeps the Chirpy inline style.
+   ============================================================ */
+
+:root div.highlighter-rouge {
+  --tn-bg: #1a1b26;
+  --tn-header-bg: #16161e;
+  --tn-border: #292e42;
+  --tn-text: #c0caf5;
+  --tn-lineno: #565f89;
+  --tn-comment: #6e7aa8;
+  --tn-purple: #bb9af7;
+  --tn-blue: #7aa2f7;
+  --tn-green: #9ece6a;
+  --tn-orange: #ff9e64;
+  --tn-cyan: #2ac3de;
+  --tn-sky: #7dcfff;
+  --tn-teal: #73daca;
+  --tn-yellow: #e0af68;
+  --tn-operator: #89ddff;
+  --tn-punct: #a9b1d6;
+  --tn-red: #f7768e;
+  --tn-selection: #283457;
+
+  margin-top: 0.75rem;
+  margin-bottom: 1.4em;
+  overflow: hidden;
+  color: var(--tn-text);
+  background-color: var(--tn-bg);
+  border: 1px solid var(--tn-border);
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgb(15 23 42 / 14%);
+}
+
+:root[data-bs-theme='dark'] div.highlighter-rouge {
+  --tn-border: #2f3549;
+
+  box-shadow: 0 12px 30px rgb(0 0 0 / 32%);
+}
+
+/* macOS traffic-light dots + dark header bar */
+
+:root div.highlighter-rouge > .code-header {
+  height: 2.35rem;
+  margin: 0;
+  padding: 0 0.45rem 0 0;
+  color: var(--tn-punct);
+  background-color: var(--tn-header-bg);
+  border-bottom: 1px solid var(--tn-border);
+
+  span {
+    line-height: 2.35rem;
+
+    i {
+      color: var(--tn-punct);
+    }
+
+    &::after {
+      color: var(--tn-punct);
+    }
+  }
+
+  button {
+    color: var(--tn-punct);
+
+    i {
+      color: var(--tn-punct);
+    }
+
+    &:not([timeout]):hover {
+      background-color: rgb(122 162 247 / 18%);
+
+      i {
+        color: var(--tn-text);
+      }
+    }
+
+    &[timeout] {
+      border-color: var(--tn-green);
+
+      i {
+        color: var(--tn-green);
+      }
+    }
+  }
+}
+
+@media all and (min-width: 576px) {
+  :root div.highlighter-rouge > .code-header::before {
+    content: '';
+    display: inline-block;
+    width: 0.75rem;
+    height: 0.75rem;
+    margin-left: 1rem;
+    border-radius: 50%;
+    background-color: #ff5f56;
+    box-shadow:
+      1.25rem 0 0 #ffbd2e,
+      2.5rem 0 0 #27c93f;
+  }
+}
+
+/* Code surface, typography, scrolling and inner table */
+
+:root div.highlighter-rouge > .highlight {
+  margin: 0;
+  padding: 0.85rem 0 0.9rem;
+  overflow-x: auto;
+  color: var(--tn-text);
+  background-color: var(--tn-bg);
+  border-radius: 0;
+  scrollbar-width: thin;
+  scrollbar-color: #3b4261 var(--tn-bg);
+
+  &::-webkit-scrollbar {
+    height: 9px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: var(--tn-bg);
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #3b4261;
+    border-radius: 9px;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background: #4a5382;
+  }
+
+  pre,
+  code {
+    font-family:
+      'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Apple SD Gothic Neo',
+      'Malgun Gothic', monospace;
+    font-size: 0.875rem;
+    line-height: 1.65;
+  }
+
+  code {
+    padding: 0;
+    color: var(--tn-text);
+    background-color: transparent;
+    border: 0;
+    border-radius: 0;
+  }
+
+  pre {
+    margin: 0 0 0;
+    color: inherit;
+    background-color: transparent;
+  }
+
+  table {
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    border: none;
+    border-collapse: collapse;
+
+    td {
+      padding: 0;
+      background-color: transparent;
+      border: none;
+      vertical-align: top;
+      font-size: inherit;
+      line-height: inherit;
+    }
+
+    td.rouge-gutter {
+      display: table-cell;
+      width: 1%;
+      margin: 0;
+      padding: 0 0.9rem 0 1rem;
+      color: var(--tn-lineno);
+      text-align: right;
+      white-space: nowrap;
+      vertical-align: top;
+      border-right: 1px solid var(--tn-border);
+      -webkit-user-select: none;
+      user-select: none;
+
+      pre,
+      .lineno {
+        margin: 0;
+        color: var(--tn-lineno);
+        text-align: right;
+        background-color: transparent;
+      }
+    }
+
+    td.rouge-code {
+      display: table-cell;
+      width: 100%;
+      padding: 0 1.5rem 0 1rem !important;
+      vertical-align: top;
+
+      pre {
+        overflow: visible;
+        margin: 0;
+        white-space: pre;
+        word-break: normal;
+      }
+    }
+  }
+
+  /* Tokyo Night syntax palette */
+
+  .k,
+  .kc,
+  .kd,
+  .kn,
+  .kp,
+  .kr,
+  .kt,
+  .kv,
+  .ow {
+    color: var(--tn-purple);
+  }
+
+  .nf,
+  .fm {
+    color: var(--tn-blue);
+  }
+
+  .s,
+  .s1,
+  .s2,
+  .sa,
+  .sb,
+  .sc,
+  .dl,
+  .sd,
+  .ss,
+  .sh,
+  .si,
+  .sx,
+  .sr {
+    color: var(--tn-green);
+  }
+
+  .m,
+  .mb,
+  .mf,
+  .mh,
+  .mi,
+  .il,
+  .mo,
+  .mx,
+  .l {
+    color: var(--tn-orange);
+  }
+
+  .nc,
+  .no,
+  .nb,
+  .nd {
+    color: var(--tn-cyan);
+  }
+
+  .nn,
+  .bp,
+  .py {
+    color: var(--tn-sky);
+  }
+
+  .nt,
+  .gh,
+  .gu,
+  .gp {
+    color: var(--tn-blue);
+  }
+
+  .gh,
+  .gu {
+    font-weight: bold;
+  }
+
+  .ne,
+  .ni {
+    color: var(--tn-orange);
+  }
+
+  .nl,
+  .vc,
+  .vg,
+  .vi,
+  .vm {
+    color: var(--tn-teal);
+  }
+
+  .na,
+  .nv {
+    color: var(--tn-yellow);
+  }
+
+  .c,
+  .ch,
+  .cd,
+  .cm,
+  .cp,
+  .cpf,
+  .c1,
+  .cs {
+    color: var(--tn-comment);
+    font-style: italic;
+  }
+
+  .o {
+    color: var(--tn-operator);
+  }
+
+  .p,
+  .pi {
+    color: var(--tn-punct);
+  }
+
+  .gr,
+  .gt {
+    color: var(--tn-red);
+  }
+
+  .gl {
+    color: var(--tn-comment);
+  }
+
+  .err {
+    color: var(--tn-red);
+    background-color: rgb(247 118 142 / 12%);
+    border: 0;
+  }
+
+  .gd {
+    color: var(--tn-red);
+    background-color: rgb(247 118 142 / 12%);
+  }
+
+  .gi {
+    color: var(--tn-green);
+    background-color: rgb(158 206 106 / 12%);
+  }
+
+  .w,
+  .n {
+    color: var(--tn-text);
+    background-color: transparent;
+  }
+}
+
+/* Blocks that Chirpy shows without line numbers */
+
+:root div.highlighter-rouge.nolineno > .highlight table td.rouge-gutter,
+:root div.highlighter-rouge.language-plaintext > .highlight table td.rouge-gutter,
+:root div.highlighter-rouge.language-console > .highlight table td.rouge-gutter,
+:root div.highlighter-rouge.language-terminal > .highlight table td.rouge-gutter {
+  display: none;
+}
+
+:root div.highlighter-rouge ::selection {
+  color: #c0caf5;
+  background-color: var(--tn-selection);
+}

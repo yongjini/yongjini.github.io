@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "[Go 입문 #1] 고루틴(Goroutine)·채널(Channel)·select로 동시성 한 번에 감 잡기"
-date: 2026-12-24 20:05:00 +0900
+date: 2026-12-24 20:01:00 +0900
 categories: ["Go"]
 tags: ["Go", "Goroutine", "Channel", "Concurrency", "Context"]
 image:

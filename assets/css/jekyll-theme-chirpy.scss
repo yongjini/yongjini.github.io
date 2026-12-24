@@ -104,6 +104,17 @@
   --hoduri-stage4-head-text: #99f6e4;
 }
 
+/* ---------- Sidebar: no avatar configured ---------- */
+
+/* `site.avatar` is empty, so hide the empty avatar ring in the sidebar. */
+#sidebar .profile-wrapper > #avatar:not(:has(img)) {
+  display: none;
+}
+
+#sidebar .profile-wrapper > #avatar:not(:has(img)) + .site-title {
+  margin-top: 0;
+}
+
 /* ---------- Category tab pages ---------- */
 
 .content .category-intro {

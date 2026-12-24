@@ -8,6 +8,8 @@ image:
   path: /images/go-study-01.png
 ---
 
+> 문법이 처음이라면 먼저 [[Go 기초 #0] 완전 초보를 위한 기본 문법·예제 가이드](/go-basics-syntax-00/)를 보고 오세요!
+
 Go를 배울 때 가장 먼저 눈에 들어오는 것은 `go` 키워드 한 줄로 동시 작업을 띄우는 문법입니다. 하지만 고루틴을 띄우는 것보다 중요한 것은 **"어떻게 안전하게 끝나게 할 것인가"** 입니다. Go 공식 문서 Effective Go는 이렇게 말합니다.
 
 > Do not communicate by sharing memory; instead, share memory by communicating.

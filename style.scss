@@ -283,6 +283,104 @@ footer {
   text-align: center;
 }
 
+//
+// CATEGORY
+//
+
+.category-badges {
+  margin: 0 0 10px;
+}
+
+.category-badge {
+  display: inline-block;
+  padding: 2px 10px;
+  margin-right: 6px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.3px;
+  color: $white;
+
+  &:hover, &:active {
+    color: $white;
+    opacity: 0.85;
+  }
+}
+
+.category-ai-news {
+  background: #6b46c1;
+}
+
+.category-it-news {
+  background: #0b7285;
+}
+
+nav a.active {
+  color: $blue;
+  font-weight: 500;
+}
+
+.post-meta {
+  margin: -5px 0 12px;
+  font-size: 14px;
+  color: $gray;
+}
+
+.category-intro {
+  color: $gray;
+}
+
+.category-list {
+  margin-top: 20px;
+}
+
+.category-item {
+  display: flex;
+  gap: 18px;
+  padding: 18px 0;
+  border-bottom: 1px solid $lightGray;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  @include mobile {
+    display: block;
+  }
+}
+
+.category-thumb {
+  flex: 0 0 200px;
+
+  img {
+    display: block;
+    width: 100%;
+    border-radius: 6px;
+  }
+
+  @include mobile {
+    display: block;
+    margin-bottom: 10px;
+  }
+}
+
+.category-info {
+  flex: 1;
+  min-width: 0;
+
+  h2 {
+    margin: 0 0 4px;
+    font-size: 20px;
+    line-height: 1.4;
+  }
+}
+
+.category-summary {
+  margin: 6px 0 0;
+  font-size: 15px;
+  color: $gray;
+}
+
 // Settled on moving the import of syntax highlighting to the bottom of the CSS
 // ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
 @import "highlights";

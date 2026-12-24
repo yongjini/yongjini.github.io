@@ -19,7 +19,9 @@
     <div class="wrapper-masthead">
       <div class="container">
         <header class="masthead clearfix">
+          {% if site.avatar and site.avatar != "" %}
           <a href="{{ site.baseurl }}/" class="site-avatar"><img src="{{ site.avatar }}" /></a>
+          {% endif %}
 
           <div class="site-info">
             <h1 class="site-name"><a href="{{ site.baseurl }}/">{{ site.name }}</a></h1>
@@ -27,8 +29,10 @@
           </div>
 
           <nav>
-            <a href="{{ site.baseurl }}/">Blog</a>
-            <a href="{{ site.baseurl }}/about">About</a>
+            <a href="{{ site.baseurl }}/"{% if page.url == "/" %} class="active"{% endif %}>전체</a>
+            <a href="{{ site.baseurl }}/category/ai-news/"{% if page.url contains "/category/ai-news" or page.categories contains "ai-news" %} class="active"{% endif %}>AI 뉴스</a>
+            <a href="{{ site.baseurl }}/category/it-news/"{% if page.url contains "/category/it-news" or page.categories contains "it-news" %} class="active"{% endif %}>IT 뉴스</a>
+            <a href="{{ site.baseurl }}/about/"{% if page.url contains "/about" %} class="active"{% endif %}>소개</a>
           </nav>
         </header>
       </div>

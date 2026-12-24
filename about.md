@@ -1,15 +1,24 @@
 ---
 layout: page
-title: About
+title: 소개
 permalink: /about/
 ---
 
-Some information about you!
+안녕하세요, **호호아빠**입니다.
 
-### More Information
+매일 아침 7시에 국내외 **AI 뉴스**와 **IT 뉴스** 동향을 정리해서 올리는 블로그입니다. 출근길에 빠르게 훑어볼 수 있도록 핵심만 골라 짧게 정리하고, 각 항목에 원문 기사 링크를 함께 걸어 둡니다.
 
-A place to include any other types of information that you'd like to include about yourself.
+### 다루는 내용
 
-### Contact me
+- **AI 뉴스**: 주요 AI 모델·서비스 출시, AI 에이전트·안전·보안, 국내외 AI 정책과 산업 동향
+- **IT 뉴스**: 반도체·데이터센터, 빅테크·클라우드, 사이버 보안, 최신 테크 트렌드
 
-[email@domain.com](mailto:email@domain.com)
+### 글 모아 보기
+
+- [전체 글]({{ site.baseurl }}/)
+- [AI 뉴스]({{ site.baseurl }}/category/ai-news/)
+- [IT 뉴스]({{ site.baseurl }}/category/it-news/)
+
+### 연락
+
+- GitHub: [github.com/yongjini](https://github.com/yongjini)

@@ -24,3 +24,7 @@ permalink: /about/
 ### 연락
 
 - GitHub: [github.com/yongjini](https://github.com/yongjini)
+
+---
+
+[개인정보처리방침]({{ site.baseurl }}/privacy/)

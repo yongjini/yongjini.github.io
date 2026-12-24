@@ -1,7 +1,7 @@
 ---
 title: 소개
 icon: fas fa-info-circle
-order: 7
+order: 9
 ---
 
 안녕하세요, **호호아빠**입니다.
@@ -14,6 +14,8 @@ order: 7
 - **IT 뉴스**: 반도체·데이터센터, 빅테크·클라우드, 최신 테크 트렌드
 - **보안 동향**: 금융·기업 침해사고, AI 기반 공격과 방어 기술, 취약점·보안 정책, 보안업계 주요 뉴스
 - **자격증 위키**: 무료 AI 수료증·배지, 개인 응시 정식 AI 자격증, AI 보안·거버넌스 자격증(AIGP·ISO/IEC 42001 등) 정리
+- **Rust**: 소유권·빌림·라이프타임 등 Rust 학습 노트
+- **Go**: 고루틴·채널·context 등 Go 동시성 학습 노트
 
 ### 글 모아 보기
 
@@ -22,6 +24,8 @@ order: 7
 - [IT 뉴스]({{ site.baseurl }}/category/it-news/)
 - [보안 동향]({{ site.baseurl }}/category/security-news/)
 - [자격증 위키]({{ site.baseurl }}/category/certifications/)
+- [Rust]({{ site.baseurl }}/category/rust/)
+- [Go]({{ site.baseurl }}/category/go/)
 - [카테고리별 글]({{ site.baseurl }}/categories/)
 - [아카이브]({{ site.baseurl }}/archives/)
 

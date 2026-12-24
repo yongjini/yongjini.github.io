@@ -1,0 +1,25 @@
+---
+layout: page
+title: Rust
+icon: fab fa-rust
+order: 5
+permalink: /category/rust/
+---
+<p class="category-intro">GC 없이도 메모리 안전성을 지키는 <strong>Rust</strong> 학습 노트를 모아 둔 곳입니다. 소유권(Ownership) · 빌림(Borrowing) · 라이프타임(Lifetime) 같은 핵심 규칙을 실제 컴파일러 에러 메시지와 직접 돌려 보는 예제로 정리합니다.</p>
+
+{% assign category_posts = site.categories['Rust'] | sort: "date" | reverse %}
+<div class="category-list">
+  {% for post in category_posts %}
+  <article class="category-item">
+    {% assign post_image = post.image.path | default: post.image %}
+    {% if post_image %}
+    <a class="category-thumb" href="{{ site.baseurl }}{{ post.url }}"><img src="{{ site.baseurl }}{{ post_image }}" alt="{{ post.title }}" /></a>
+    {% endif %}
+    <div class="category-info">
+      <h2><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h2>
+      <p class="category-meta">{{ post.date | date: "%Y년 %m월 %d일" }}</p>
+      <p class="category-summary">{{ post.content | strip_html | normalize_whitespace | truncate: 140 }}</p>
+    </div>
+  </article>
+  {% endfor %}
+</div>

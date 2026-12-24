@@ -2,6 +2,14 @@
 
 tabs:
   about: 소개
+  # Chirpy's <head> looks the tab label up by the downcased front-matter title
+  # for pages in the `tabs` collection, so map our Korean tab titles as well.
+  "소개": 소개
+  "개인정보처리방침": 개인정보처리방침
+  "ai 뉴스": AI 뉴스
+  "it 뉴스": IT 뉴스
+  "보안 동향": 보안 동향
+  "자격증": 자격증
 
 post:
   written_by: 글쓴이

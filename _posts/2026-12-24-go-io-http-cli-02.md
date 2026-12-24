@@ -232,7 +232,7 @@ title=JSON pages=42 (float64)
 
 여기서 기억할 점:
 
-- 구조체 태그 `` `json:"title"` ``은 JSON 키 이름을 정합니다. `json:"finished,omitempty"`의 `omitempty`는 필드가 제로값(`false`, `0`, `""`, `nil`)일 때 키 자체를 생략합니다. 위 출력에서 두 번째 책에 `"finished"`가 없는 이유입니다.
+- 구조체 태그 `json:"title"`은 JSON 키 이름을 정합니다. `json:"finished,omitempty"`의 `omitempty`는 필드가 제로값(`false`, `0`, `""`, `nil`)일 때 키 자체를 생략합니다. 위 출력에서 두 번째 책에 `"finished"`가 없는 이유입니다.
 - `encoding/json`은 **내보내는 필드(대문자로 시작)**만 다룹니다. 소문자로 시작하는 필드는 조용히 무시되니 주의하세요.
 - `json.Marshal`은 한 줄짜리 압축 JSON을, `json.MarshalIndent(v, "", "  ")`는 사람이 읽기 좋은 JSON을 만듭니다. 반대 방향은 `json.Unmarshal(data, &v)`입니다.
 - JSON에 없는 필드는 오류가 아니라 제로값으로 채워집니다. 반대로 JSON에 모르는 키가 있어도 기본은 무시됩니다. 엄격하게 검사하고 싶으면 `dec := json.NewDecoder(r); dec.DisallowUnknownFields()`를 씁니다.
@@ -677,7 +677,7 @@ ok  	todo-api	0.005s
 ## 5. 오늘의 핵심 체크리스트 4줄
 
 1. **파일 I/O** — `os.WriteFile` / `os.ReadFile`은 파일 전체를 한 번에, `bufio.Scanner`는 한 줄씩 읽는다. `sc.Err()`를 꼭 확인하고, 64KB를 넘는 줄은 `sc.Buffer`로 늘린다. 이어 쓰기는 `os.OpenFile`에 `os.O_APPEND` 옵션.
-2. **JSON** — `encoding/json`의 구조체 태그 `` `json:"..."` ``로 키를 정하고 `MarshalIndent` / `Unmarshal`로 변환한다. 빠진 필드는 제로값, `map[string]any`의 숫자는 `float64`라는 점을 기억하자.
+2. **JSON** — `encoding/json`의 구조체 태그 `json:"..."`로 키를 정하고 `MarshalIndent` / `Unmarshal`로 변환한다. 빠진 필드는 제로값, `map[string]any`의 숫자는 `float64`라는 점을 기억하자.
 3. **HTTP** — `net/http`의 `ServeMux`는 Go 1.22+ 메서드·경로 패턴(`"GET /todos"`, `"POST /todos/{id}/done"`)과 `r.PathValue`를 쓴다. 클라이언트는 타임아웃이 있는 `http.Client`로 만들고 `defer resp.Body.Close()`와 상태 코드 확인을 빠뜨리지 않는다.
 4. **REST API** — JSON 파일 저장은 `sync.Mutex`로 보호하고 읽고 쓰는 함수를 분리한다. 라우팅을 `newMux(store)`로 빼면 `httptest.NewServer`와 `t.TempDir()`로 포트 충돌 없이 테스트할 수 있다.
 

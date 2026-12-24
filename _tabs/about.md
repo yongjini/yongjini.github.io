@@ -1,7 +1,7 @@
 ---
-layout: page
 title: 소개
-permalink: /about/
+icon: fas fa-info-circle
+order: 7
 ---
 
 안녕하세요, **호호아빠**입니다.
@@ -22,6 +22,8 @@ permalink: /about/
 - [IT 뉴스]({{ site.baseurl }}/category/it-news/)
 - [보안 동향]({{ site.baseurl }}/category/security-news/)
 - [자격증 위키]({{ site.baseurl }}/category/certifications/)
+- [카테고리별 글]({{ site.baseurl }}/categories/)
+- [아카이브]({{ site.baseurl }}/archives/)
 
 ### 연락
 

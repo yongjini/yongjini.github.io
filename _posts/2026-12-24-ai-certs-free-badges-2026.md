@@ -2,11 +2,10 @@
 layout: post
 title: "[자격증 위키] 2026 AI 자격증 · 무료 수료증 총정리 (OpenAI·Anthropic·MS·AWS·AICE)"
 date: 2026-12-24 16:30:00 +0900
-categories: [certifications]
-image: /images/cert-ai-all-2026.png
+categories: ["자격증"]
+image:
+  path: /images/cert-ai-all-2026.png
 ---
-
-![대표 이미지](/images/cert-ai-all-2026.png)
 
 "무료로 딸 수 있는 AI 자격증 7가지"라는 글이 인스타그램과 유튜브에서 자주 공유됩니다. 실제로 각 제공사의 공식 안내를 하나씩 대조해 보면 무료 여부, 언어, 받을 수 있는 증명의 성격이 제각각입니다. 이 글은 **2026년 12월 공식 안내 기준**으로 무료 수료증 · 배지 7종을 팩트체크하고, OpenAI · Anthropic의 공식 인증 현황, 개인이 현재 응시할 수 있는 정식 AI 자격증 5종을 한 표로 정리합니다.
 

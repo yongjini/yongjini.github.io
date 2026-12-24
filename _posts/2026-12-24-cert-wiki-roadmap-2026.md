@@ -2,11 +2,10 @@
 layout: post
 title: "[자격증 위키] 2026 AI · 보안 · 거버넌스 자격증 한눈에 보기 (전체 로드맵)"
 date: 2026-12-24 17:00:00 +0900
-categories: [certifications]
-image: /images/cert-wiki-roadmap-2026.png
+categories: ["자격증"]
+image:
+  path: /images/cert-wiki-roadmap-2026.png
 ---
-
-![대표 이미지](/images/cert-wiki-roadmap-2026.png)
 
 AI 자격증 이야기는 SNS를 타고 빠르게 퍼지지만, 막상 찾아보면 "무료 자격증 7종"이라는 제목과 실제 비용 조건이 다른 경우가 많고, 수료증·배지와 정식 자격증을 섞어 소개하는 글도 적지 않습니다. 이 **자격증 위키**는 2026년 12월 각 제공사 공식 안내를 기준으로 AI · 보안 · 거버넌스 자격증을 세 계층으로 나누고, 목적별로 어떤 순서로 준비하면 좋은지 정리한 인덱스입니다.
 

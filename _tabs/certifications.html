@@ -1,9 +1,10 @@
 ---
 layout: page
 title: 자격증
+icon: fas fa-certificate
+order: 4
 permalink: /category/certifications/
 ---
-
 <p class="category-intro">AI · 보안 · 거버넌스 · 클라우드 자격증을 <strong>공개 위키</strong> 형식으로 정리한 공간입니다. 무료 수료증과 배지, 개인이 응시할 수 있는 정식 AI 자격증, AIGP · ISO/IEC 42001 · 국내 보안 자격증, AWS · Azure · GCP · 쿠버네티스 클라우드 자격증 테크트리를 2026년 12월 공식 안내 기준으로 비교하고 학습 순서까지 안내합니다.</p>
 
 <h2>트랙별 빠른 이동</h2>
@@ -33,18 +34,17 @@ permalink: /category/certifications/
 
 <h2>위키 글 목록</h2>
 
-{% assign category_posts = site.categories['certifications'] | sort: "date" | reverse %}
+{% assign category_posts = site.categories['자격증'] | sort: "date" | reverse %}
 <div class="category-list">
   {% for post in category_posts %}
   <article class="category-item">
-    {% if post.image %}
-    <a class="category-thumb" href="{{ site.baseurl }}{{ post.url }}">
-      <img src="{{ site.baseurl }}{{ post.image }}" alt="{{ post.title }}" />
-    </a>
+    {% assign post_image = post.image.path | default: post.image %}
+    {% if post_image %}
+    <a class="category-thumb" href="{{ site.baseurl }}{{ post.url }}"><img src="{{ site.baseurl }}{{ post_image }}" alt="{{ post.title }}" /></a>
     {% endif %}
     <div class="category-info">
       <h2><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h2>
-      <p class="post-meta">{{ post.date | date: "%B %e, %Y" }}</p>
+      <p class="category-meta">{{ post.date | date: "%Y년 %m월 %d일" }}</p>
       <p class="category-summary">{{ post.content | strip_html | normalize_whitespace | truncate: 140 }}</p>
     </div>
   </article>

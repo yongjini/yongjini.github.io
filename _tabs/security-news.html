@@ -1,23 +1,23 @@
 ---
 layout: page
 title: 보안 동향
+icon: fas fa-shield-halved
+order: 3
 permalink: /category/security-news/
 ---
-
 <p class="category-intro">매일 아침 금융·기업 침해사고, AI 기반 공격과 방어 기술, 취약점·보안 정책 등 주요 보안업계 동향을 정리한 글을 모아 둔 곳입니다.</p>
 
-{% assign category_posts = site.categories['security-news'] | sort: "date" | reverse %}
+{% assign category_posts = site.categories['보안 동향'] | sort: "date" | reverse %}
 <div class="category-list">
   {% for post in category_posts %}
   <article class="category-item">
-    {% if post.image %}
-    <a class="category-thumb" href="{{ site.baseurl }}{{ post.url }}">
-      <img src="{{ site.baseurl }}{{ post.image }}" alt="{{ post.title }}" />
-    </a>
+    {% assign post_image = post.image.path | default: post.image %}
+    {% if post_image %}
+    <a class="category-thumb" href="{{ site.baseurl }}{{ post.url }}"><img src="{{ site.baseurl }}{{ post_image }}" alt="{{ post.title }}" /></a>
     {% endif %}
     <div class="category-info">
       <h2><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h2>
-      <p class="post-meta">{{ post.date | date: "%B %e, %Y" }}</p>
+      <p class="category-meta">{{ post.date | date: "%Y년 %m월 %d일" }}</p>
       <p class="category-summary">{{ post.content | strip_html | normalize_whitespace | truncate: 140 }}</p>
     </div>
   </article>

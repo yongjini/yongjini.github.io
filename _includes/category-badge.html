@@ -1,7 +1,0 @@
-{% assign badge_post = include.post %}
-<div class="category-badges">
-{% if badge_post.categories contains 'ai-news' %}<a class="category-badge category-ai-news" href="{{ site.baseurl }}/category/ai-news/">AI 뉴스</a>{% endif %}
-{% if badge_post.categories contains 'it-news' %}<a class="category-badge category-it-news" href="{{ site.baseurl }}/category/it-news/">IT 뉴스</a>{% endif %}
-{% if badge_post.categories contains 'security-news' %}<a class="category-badge category-security-news" href="{{ site.baseurl }}/category/security-news/">보안 동향</a>{% endif %}
-{% if badge_post.categories contains 'certifications' %}<a class="category-badge category-certifications" href="{{ site.baseurl }}/category/certifications/">자격증</a>{% endif %}
-</div>

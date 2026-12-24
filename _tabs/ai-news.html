@@ -1,23 +1,23 @@
 ---
 layout: page
 title: AI 뉴스
+icon: fas fa-robot
+order: 1
 permalink: /category/ai-news/
 ---
-
 <p class="category-intro">매일 아침 주요 AI 모델·서비스, AI 에이전트·안전·보안, 국내외 AI 정책과 산업 동향을 정리한 글을 모아 둔 곳입니다.</p>
 
-{% assign category_posts = site.categories['ai-news'] | sort: "date" | reverse %}
+{% assign category_posts = site.categories['AI 뉴스'] | sort: "date" | reverse %}
 <div class="category-list">
   {% for post in category_posts %}
   <article class="category-item">
-    {% if post.image %}
-    <a class="category-thumb" href="{{ site.baseurl }}{{ post.url }}">
-      <img src="{{ site.baseurl }}{{ post.image }}" alt="{{ post.title }}" />
-    </a>
+    {% assign post_image = post.image.path | default: post.image %}
+    {% if post_image %}
+    <a class="category-thumb" href="{{ site.baseurl }}{{ post.url }}"><img src="{{ site.baseurl }}{{ post_image }}" alt="{{ post.title }}" /></a>
     {% endif %}
     <div class="category-info">
       <h2><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h2>
-      <p class="post-meta">{{ post.date | date: "%B %e, %Y" }}</p>
+      <p class="category-meta">{{ post.date | date: "%Y년 %m월 %d일" }}</p>
       <p class="category-summary">{{ post.content | strip_html | normalize_whitespace | truncate: 140 }}</p>
     </div>
   </article>

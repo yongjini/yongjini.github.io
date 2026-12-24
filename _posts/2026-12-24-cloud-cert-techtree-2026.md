@@ -2,11 +2,10 @@
 layout: post
 title: "[자격증 위키] 2026 클라우드 자격증 테크트리 (AWS · Azure · GCP · 쿠버네티스)"
 date: 2026-12-24 17:30:00 +0900
-categories: [certifications]
-image: /images/cert-cloud-2026.png
+categories: ["자격증"]
+image:
+  path: /images/cert-cloud-2026.png
 ---
-
-![대표 이미지](/images/cert-cloud-2026.png)
 
 클라우드 자격증은 크게 **AWS · Microsoft Azure · Google Cloud(GCP)** 세 진영과, 벤더 중립인 **쿠버네티스(CNCF · Linux Foundation)** 트랙으로 나뉩니다. 같은 "Associate"라도 응시료, 한국어 응시 가능 여부, 유효기간과 갱신 방식이 제각각이고, 2026년에는 AWS와 Azure 모두 시험 코드가 교체된 자격증이 나왔습니다.
 

@@ -1,22 +1,4 @@
 ---
-layout: default
+layout: home
+# Index page
 ---
-
-<div class="posts">
-  {% for post in site.posts %}
-    <article class="post">
-
-      {% include category-badge.html post=post %}
-
-      <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
-
-      <p class="post-meta">{{ post.date | date: "%B %e, %Y" }}</p>
-
-      <div class="entry">
-        <p>{{ post.content | strip_html | normalize_whitespace | truncate: 180 }}</p>
-      </div>
-
-      <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">더 보기 →</a>
-    </article>
-  {% endfor %}
-</div>

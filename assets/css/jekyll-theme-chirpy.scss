@@ -1,0 +1,550 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* ============================================================
+   Custom styles for blog.hoduri.com (Chirpy v7.6)
+   - Certification wiki (category tabs, tables, callouts)
+   - Cloud certification tech tree (2x2 flow diagram)
+   Light/dark themes follow Chirpy's `data-bs-theme` attribute.
+   ============================================================ */
+
+:root {
+  /* wiki */
+  --hoduri-border: #d9e2e8;
+  --hoduri-bg-soft: #f8fbfc;
+  --hoduri-bg-hover: #f1faf8;
+  --hoduri-accent: #0f766e;
+  --hoduri-accent-soft: #f1faf8;
+  --hoduri-muted: #5f6b76;
+
+  /* tables */
+  --hoduri-table-border: #d9dee3;
+  --hoduri-table-head-bg: #eef4f6;
+  --hoduri-table-head-text: #1f2933;
+  --hoduri-table-stripe: #fafcfc;
+
+  /* cloud tech tree */
+  --hoduri-tree-bg-from: #f4f8fc;
+  --hoduri-tree-bg-to: #f8fbfc;
+  --hoduri-tree-border: #d6e2ee;
+  --hoduri-tree-card-bg: #ffffff;
+  --hoduri-tree-card-shadow: 0 2px 6px rgb(15 23 42 / 5%);
+  --hoduri-tree-head-bg: #eaf3fd;
+  --hoduri-tree-head-border: #dbe7f3;
+  --hoduri-tree-head-text: #0f2a52;
+  --hoduri-tree-head-muted: #4b6478;
+  --hoduri-tree-step-bg: #1d4ed8;
+  --hoduri-tree-step-text: #ffffff;
+  --hoduri-tree-arrow: #1d4ed8;
+  --hoduri-tree-item-bg: #fbfdff;
+  --hoduri-tree-item-border: #e4edf5;
+  --hoduri-tree-text: #334155;
+  --hoduri-tree-strong: #0f172a;
+  --hoduri-tree-muted: #64748b;
+
+  --hoduri-stage2-head-bg: #e2efff;
+  --hoduri-stage2-step-bg: #1e40af;
+  --hoduri-stage3-head-bg: #dbe7fb;
+  --hoduri-stage3-step-bg: #172554;
+  --hoduri-stage4-head-bg: #e0f4f1;
+  --hoduri-stage4-head-border: #cbe8e4;
+  --hoduri-stage4-step-bg: #0f766e;
+  --hoduri-stage4-head-text: #134e4a;
+}
+
+:root[data-bs-theme='dark'] {
+  --hoduri-border: #2c3a44;
+  --hoduri-bg-soft: #1a222a;
+  --hoduri-bg-hover: #1e2c33;
+  --hoduri-accent: #5eead4;
+  --hoduri-accent-soft: #132c2c;
+  --hoduri-muted: #97a6b3;
+
+  --hoduri-table-border: #33414d;
+  --hoduri-table-head-bg: #202c36;
+  --hoduri-table-head-text: #e2e8f0;
+  --hoduri-table-stripe: #1b242c;
+
+  --hoduri-tree-bg-from: #151c24;
+  --hoduri-tree-bg-to: #172029;
+  --hoduri-tree-border: #2e3d4b;
+  --hoduri-tree-card-bg: #1b242d;
+  --hoduri-tree-card-shadow: 0 2px 8px rgb(0 0 0 / 35%);
+  --hoduri-tree-head-bg: #1d2c3f;
+  --hoduri-tree-head-border: #2a3d55;
+  --hoduri-tree-head-text: #dbeafe;
+  --hoduri-tree-head-muted: #9fb3c8;
+  --hoduri-tree-step-bg: #2563eb;
+  --hoduri-tree-step-text: #ffffff;
+  --hoduri-tree-arrow: #60a5fa;
+  --hoduri-tree-item-bg: #1f2a34;
+  --hoduri-tree-item-border: #2c3a47;
+  --hoduri-tree-text: #cbd5e1;
+  --hoduri-tree-strong: #f1f5f9;
+  --hoduri-tree-muted: #94a3b8;
+
+  --hoduri-stage2-head-bg: #1c3350;
+  --hoduri-stage2-step-bg: #2563eb;
+  --hoduri-stage3-head-bg: #1a2a44;
+  --hoduri-stage3-step-bg: #3b82f6;
+  --hoduri-stage4-head-bg: #13322f;
+  --hoduri-stage4-head-border: #1f4a45;
+  --hoduri-stage4-step-bg: #0d9488;
+  --hoduri-stage4-head-text: #99f6e4;
+}
+
+/* ---------- Category tab pages ---------- */
+
+.content .category-intro {
+  color: var(--text-muted-color);
+}
+
+.content .category-list {
+  margin-top: 20px;
+}
+
+.content .category-item {
+  display: flex;
+  gap: 18px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--main-border-color);
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  @media (max-width: 767.98px) {
+    display: block;
+  }
+}
+
+.content .category-thumb {
+  display: block;
+  flex: 0 0 200px;
+  max-width: 200px;
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  @media (max-width: 767.98px) {
+    margin-bottom: 10px;
+  }
+}
+
+.content .category-info {
+  flex: 1;
+  min-width: 0;
+
+  h2 {
+    margin: 0 0 4px;
+    font-size: 1.25rem;
+    line-height: 1.4;
+  }
+}
+
+.content .category-summary {
+  margin: 6px 0 0;
+  font-size: 0.94rem;
+  color: var(--text-muted-color);
+}
+
+.content .category-meta {
+  margin: 0 0 12px;
+  font-size: 0.85rem;
+  color: var(--text-muted-color);
+}
+
+/* ---------- Certification wiki ---------- */
+
+.content .wiki-tracks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0 28px;
+
+  @media (max-width: 767.98px) {
+    grid-template-columns: 1fr;
+  }
+
+  > .wiki-track:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+.content a.wiki-track {
+  display: block;
+  padding: 16px 18px;
+  border: 1px solid var(--hoduri-border);
+  border-radius: 10px;
+  background: var(--hoduri-bg-soft);
+  color: var(--text-color);
+  text-decoration: none;
+
+  &:hover,
+  &:active {
+    border-color: var(--hoduri-accent);
+    background: var(--hoduri-bg-hover);
+    color: var(--text-color);
+  }
+
+  strong {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--hoduri-accent);
+    font-size: 1.02rem;
+    line-height: 1.4;
+  }
+
+  span {
+    display: block;
+    font-size: 0.87rem;
+    line-height: 1.5;
+    color: var(--hoduri-muted);
+  }
+}
+
+.content .table-wrap {
+  margin: 20px 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+
+  .table-wrapper {
+    margin-bottom: 0;
+  }
+
+  table {
+    margin: 0;
+    min-width: 560px;
+  }
+}
+
+.content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  line-height: 1.5;
+
+  @media (max-width: 767.98px) {
+    font-size: 0.87rem;
+  }
+}
+
+.content .table-wrapper > table thead {
+  border-bottom: none;
+}
+
+.content .table-wrapper > table thead th,
+.content .table-wrapper > table tbody td,
+.content table th,
+.content table td {
+  padding: 8px 10px;
+  border: 1px solid var(--hoduri-table-border);
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+  font-size: inherit;
+}
+
+.content .table-wrapper > table thead th,
+.content table th {
+  background: var(--hoduri-table-head-bg);
+  color: var(--hoduri-table-head-text);
+  font-weight: 700;
+}
+
+.content .table-wrapper > table tbody tr:nth-child(2n),
+.content .table-wrapper > table tbody tr:nth-child(2n + 1) {
+  background-color: transparent;
+}
+
+.content table td {
+  background: transparent;
+}
+
+.content .table-wrapper > table tbody tr:nth-child(even) td,
+.content table tr:nth-child(even) td {
+  background: var(--hoduri-table-stripe);
+}
+
+.content .wiki-note {
+  margin: 18px 0;
+  padding: 12px 16px;
+  border-left: 3px solid var(--hoduri-accent);
+  background: var(--hoduri-accent-soft);
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+.content .wiki-checklist {
+  list-style: none;
+  padding-left: 4px;
+
+  li {
+    margin: 4px 0;
+    font-size: 0.94rem;
+  }
+}
+
+.content .wiki-links {
+  margin-top: 8px;
+  padding-left: 22px;
+}
+
+/* ---------- Cloud certification tech tree ---------- */
+
+.content .cloud-tree-wrap {
+  margin: 22px 0 10px;
+  padding: 18px 16px;
+  border: 1px solid var(--hoduri-tree-border);
+  border-radius: 12px;
+  background: linear-gradient(180deg, var(--hoduri-tree-bg-from) 0%, var(--hoduri-tree-bg-to) 100%);
+}
+
+.content .cloud-tree {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px 36px;
+  align-items: stretch;
+
+  @media (max-width: 767.98px) {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+.content .cloud-tree-col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid var(--hoduri-tree-border);
+  border-radius: 10px;
+  background: var(--hoduri-tree-card-bg);
+  box-shadow: var(--hoduri-tree-card-shadow);
+}
+
+/* Snaking 2 x 2 flow: STEP 1 -> STEP 2 on the top row, STEP 3 -> STEP 4 below it. */
+.content .cloud-tree-col.stage-1 {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.content .cloud-tree-col.stage-2 {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.content .cloud-tree-col.stage-3 {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.content .cloud-tree-col.stage-4 {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.content .cloud-tree-col.stage-2::before,
+.content .cloud-tree-col.stage-3::before,
+.content .cloud-tree-col.stage-4::before {
+  position: absolute;
+  color: var(--hoduri-tree-arrow);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.content .cloud-tree-col.stage-2::before {
+  content: "\2192";
+  top: 50%;
+  left: -26px;
+  transform: translateY(-50%);
+}
+
+.content .cloud-tree-col.stage-3::before {
+  content: "\2193";
+  top: -26px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.content .cloud-tree-col.stage-4::before {
+  content: "\2190";
+  top: 50%;
+  right: -26px;
+  transform: translateY(-50%);
+}
+
+@media (max-width: 767.98px) {
+  .content .cloud-tree-col.stage-1,
+  .content .cloud-tree-col.stage-2,
+  .content .cloud-tree-col.stage-3,
+  .content .cloud-tree-col.stage-4 {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .content .cloud-tree-col.stage-2::before,
+  .content .cloud-tree-col.stage-3::before,
+  .content .cloud-tree-col.stage-4::before {
+    content: "\2193";
+    top: -26px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
+}
+
+.content .cloud-tree-head {
+  padding: 12px 14px 11px;
+  border-radius: 9px 9px 0 0;
+  border-bottom: 1px solid var(--hoduri-tree-head-border);
+  background: var(--hoduri-tree-head-bg);
+
+  .cloud-tree-step {
+    display: inline-block;
+    margin-bottom: 5px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--hoduri-tree-step-bg);
+    color: var(--hoduri-tree-step-text);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.5;
+  }
+
+  strong {
+    display: block;
+    color: var(--hoduri-tree-head-text);
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+
+  em {
+    display: block;
+    margin-top: 3px;
+    color: var(--hoduri-tree-head-muted);
+    font-size: 0.78rem;
+    font-style: normal;
+    line-height: 1.45;
+  }
+}
+
+.content .cloud-tree-col.stage-2 .cloud-tree-head {
+  background: var(--hoduri-stage2-head-bg);
+
+  .cloud-tree-step {
+    background: var(--hoduri-stage2-step-bg);
+  }
+}
+
+.content .cloud-tree-col.stage-3 .cloud-tree-head {
+  background: var(--hoduri-stage3-head-bg);
+
+  .cloud-tree-step {
+    background: var(--hoduri-stage3-step-bg);
+  }
+}
+
+.content .cloud-tree-col.stage-4 .cloud-tree-head {
+  background: var(--hoduri-stage4-head-bg);
+  border-bottom-color: var(--hoduri-stage4-head-border);
+
+  .cloud-tree-step {
+    background: var(--hoduri-stage4-step-bg);
+  }
+
+  strong {
+    color: var(--hoduri-stage4-head-text);
+  }
+}
+
+.content .cloud-tree-items {
+  list-style: none;
+  margin: 0;
+  padding: 10px 10px 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  li {
+    margin: 0;
+    padding: 7px 9px;
+    border: 1px solid var(--hoduri-tree-item-border);
+    border-radius: 8px;
+    background: var(--hoduri-tree-item-bg);
+    font-size: 0.78rem;
+    line-height: 1.4;
+    color: var(--hoduri-tree-text);
+  }
+
+  b {
+    color: var(--hoduri-tree-strong);
+    font-size: 0.78rem;
+    line-height: 1.4;
+  }
+
+  small {
+    display: block;
+    margin-top: 1px;
+    color: var(--hoduri-tree-muted);
+    font-size: 0.69rem;
+    line-height: 1.4;
+  }
+}
+
+.content .cloud-prov {
+  display: inline-block;
+  margin-right: 5px;
+  padding: 0 5px;
+  border-radius: 4px;
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  vertical-align: 1px;
+
+  &.prov-aws {
+    background: #ff9900;
+    color: #232f3e;
+  }
+
+  &.prov-azure {
+    background: #0078d4;
+    color: #ffffff;
+  }
+
+  &.prov-gcp {
+    background: #1a73e8;
+    color: #ffffff;
+  }
+
+  &.prov-k8s {
+    background: #326ce5;
+    color: #ffffff;
+  }
+}
+
+.content .cloud-tree-caption {
+  margin: 8px 2px 26px;
+  color: var(--hoduri-tree-muted);
+  font-size: 0.81rem;
+  line-height: 1.55;
+}

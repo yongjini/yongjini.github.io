@@ -2,11 +2,10 @@
 layout: post
 title: "[자격증 위키] AI 보안 · 거버넌스 자격증 가이드 (AIGP · ISO/IEC 42001 · 국내 보안)"
 date: 2026-12-24 16:00:00 +0900
-categories: [certifications]
-image: /images/cert-governance-2026.png
+categories: ["자격증"]
+image:
+  path: /images/cert-governance-2026.png
 ---
-
-![대표 이미지](/images/cert-governance-2026.png)
 
 2026년 1월 국내 AI 기본법이 시행되면서 금융권 · 대기업에서는 AI를 '잘 쓰는 것'을 넘어 **AI 보안 · 규제 · 리스크를 통제할 수 있는 사람**을 찾기 시작했습니다. 이 글은 AI 거버넌스 분야의 대표 자격인 **IAPP AIGP**와 **ISO/IEC 42001(AIMS)**, 그리고 국내 보안 · 개인정보 자격증을 한곳에서 비교하고 학습 순서를 정리한 공개 위키입니다.
 

@@ -283,7 +283,7 @@ error[E0502]: cannot borrow `s` as mutable because it is also borrowed as immuta
 - 메시지의 `help:`가 제안하는 코드를 그대로 적용하기 전에, 내가 정말 소유권을 넘길 의도였는지 먼저 생각해 보세요. 빌림으로 충분한데 `clone()`을 넣으면 불필요한 복사가 생깁니다.
 - 에러 코드는 [Rust 에러 코드 인덱스](https://doc.rust-lang.org/error_codes/)에서 검색할 수 있습니다.
 
-## 4. 라이프타임 'a: 처음 만났을 때 보는 법
+## 4. 라이프타임 `'a`를 처음 만날 때 보는 법
 
 라이프타임은 입문자가 가장 겁을 먹는 주제입니다. 하지만 처음 이해할 때 필요한 핵심은 하나입니다.
 

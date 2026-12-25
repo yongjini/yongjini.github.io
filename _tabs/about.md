@@ -1,7 +1,7 @@
 ---
 title: 소개
 icon: fas fa-info-circle
-order: 10
+order: 11
 ---
 
 안녕하세요, **호호아빠**입니다.
@@ -17,6 +17,7 @@ order: 10
 - **Rust**: 소유권·빌림·라이프타임 등 Rust 학습 노트
 - **Go**: 고루틴·채널·context 등 Go 동시성 학습 노트
 - **GitHub 트렌딩**: 매주 GitHub Trending Weekly 인기 프로젝트 TOP 10
+- **오픈소스 추천**: 써 볼 만한 오픈소스 프로젝트를 골라 기능·설치법·보안 주의점까지 정리한 소개 글
 
 ### 글 모아 보기
 
@@ -28,6 +29,7 @@ order: 10
 - [Rust]({{ site.baseurl }}/category/rust/)
 - [Go]({{ site.baseurl }}/category/go/)
 - [GitHub 트렌딩]({{ site.baseurl }}/category/github-trending/)
+- [오픈소스 추천]({{ site.baseurl }}/category/github-picks/)
 - [카테고리별 글]({{ site.baseurl }}/categories/)
 - [아카이브]({{ site.baseurl }}/archives/)
 

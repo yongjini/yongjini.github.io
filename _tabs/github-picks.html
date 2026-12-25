@@ -7,7 +7,9 @@ permalink: /category/github-picks/
 ---
 <p class="category-intro">직접 써 볼 만한 <strong>오픈소스 프로젝트</strong>를 골라 기능, 설치 방법, 보안·운영 주의점까지 한 편씩 정리해 소개하는 곳입니다.</p>
 
-{% assign category_posts = site.categories['오픈소스 추천'] | sort: "date" | reverse %}
+{% assign category_posts = site.categories['오픈소스 추천'] %}
+{% unless category_posts %}{% assign category_posts = "" | split: "" %}{% endunless %}
+{% assign category_posts = category_posts | sort: "date" | reverse %}
 <div class="category-list">
   {% for post in category_posts %}
   <article class="category-item">

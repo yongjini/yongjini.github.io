@@ -4,6 +4,7 @@ title: "[자격증 위키] AI 보안 · 거버넌스 자격증 가이드 (AIGP �
 description: "[자격증 위키] AI 거버넌스 대표 자격 IAPP AIGP(BoK v2.1)와 ISO/IEC 42001(AIMS) 부속서 A 통제, 정보보안기사·CPPG·ADsP를 비교하고 응시료·시험 영역·학습 순서를 2026년 12월 기준으로 정리했습니다."
 date: 2026-12-24 16:00:00 +0900
 categories: ["자격증"]
+tags: ["자격증", "거버넌스", "AIGP", "ISO 42001", "보안", "정보보안기사"]
 image:
   path: /images/cert-governance-2026.png
 ---

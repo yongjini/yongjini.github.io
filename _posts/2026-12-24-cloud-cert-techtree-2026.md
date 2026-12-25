@@ -4,6 +4,7 @@ title: "[자격증 위키] 2026 클라우드 자격증 테크트리 (AWS · Azur
 description: "[자격증 위키] 2026년 12월 공식 안내 기준으로 AWS·Azure·GCP·쿠버네티스(CNCF) 클라우드 자격증을 입문→실무→전문가→보안 4단계 테크트리로 정리하고, 바뀐 시험 코드(AI-200·SC-500·SOA-C03)와 응시료·한국어 응시 여부·갱신 비용을 비교합니다."
 date: 2026-12-24 17:30:00 +0900
 categories: ["자격증"]
+tags: ["자격증", "클라우드", "AWS", "Azure", "GCP", "쿠버네티스"]
 image:
   path: /images/cert-cloud-2026.png
 ---

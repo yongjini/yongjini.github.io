@@ -1,0 +1,25 @@
+---
+layout: page
+title: GitHub 트렌딩
+icon: fab fa-github
+order: 7
+permalink: /category/github-trending/
+---
+<p class="category-intro">매주 <strong>GitHub Trending Weekly</strong>에서 가장 많은 관심을 받은 오픈소스 프로젝트 <strong>TOP 10</strong>을 누적 별·주간 별·공식 미리보기 카드와 함께 정리하는 곳입니다.</p>
+
+{% assign category_posts = site.categories['GitHub 트렌딩'] | sort: "date" | reverse %}
+<div class="category-list">
+  {% for post in category_posts %}
+  <article class="category-item">
+    {% assign post_image = post.image.path | default: post.image %}
+    {% if post_image %}
+    <a class="category-thumb" href="{{ site.baseurl }}{{ post.url }}"><img src="{{ site.baseurl }}{{ post_image }}" alt="{{ post.title }}" /></a>
+    {% endif %}
+    <div class="category-info">
+      <h2><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h2>
+      <p class="category-meta">{{ post.date | date: "%Y년 %m월 %d일" }}</p>
+      <p class="category-summary">{{ post.content | strip_html | normalize_whitespace | truncate: 140 }}</p>
+    </div>
+  </article>
+  {% endfor %}
+</div>

@@ -1,7 +1,7 @@
 ---
 title: 소개
 icon: fas fa-info-circle
-order: 9
+order: 10
 ---
 
 안녕하세요, **호호아빠**입니다.
@@ -16,6 +16,7 @@ order: 9
 - **자격증 위키**: 무료 AI 수료증·배지, 개인 응시 정식 AI 자격증, AI 보안·거버넌스 자격증(AIGP·ISO/IEC 42001 등) 정리
 - **Rust**: 소유권·빌림·라이프타임 등 Rust 학습 노트
 - **Go**: 고루틴·채널·context 등 Go 동시성 학습 노트
+- **GitHub 트렌딩**: 매주 GitHub Trending Weekly 인기 프로젝트 TOP 10
 
 ### 글 모아 보기
 
@@ -26,6 +27,7 @@ order: 9
 - [자격증 위키]({{ site.baseurl }}/category/certifications/)
 - [Rust]({{ site.baseurl }}/category/rust/)
 - [Go]({{ site.baseurl }}/category/go/)
+- [GitHub 트렌딩]({{ site.baseurl }}/category/github-trending/)
 - [카테고리별 글]({{ site.baseurl }}/categories/)
 - [아카이브]({{ site.baseurl }}/archives/)
 

@@ -1,0 +1,60 @@
+# 호호아빠
+
+> 매일 아침 AI · IT · 보안업계 동향과 공개 SW 패치 가이드, 자격증 위키, Rust·Go 실전 연재, 주간 GitHub 트렌딩 TOP 10을 정리하는 기술 블로그입니다.
+
+호호아빠(https://blog.hoduri.com/)는 출근길에 빠르게 훑어볼 수 있도록 국내외 기술 뉴스와 실무 가이드를 핵심만 골라 요약하고 원문 링크를 함께 제공합니다. AI·보안·거버넌스·클라우드 자격증 정보는 공개 위키 형식으로, Rust·Go 학습 글은 실제로 컴파일·실행해 확인한 예제 중심으로 정리합니다.
+
+## 주요 카테고리
+
+- [AI 뉴스](https://blog.hoduri.com/category/ai-news/): 매일 아침 주요 AI 모델·서비스, AI 에이전트·안전·보안, 국내외 AI 정책과 산업 동향을 정리합니다.
+- [IT 뉴스](https://blog.hoduri.com/category/it-news/): 매일 아침 반도체·데이터센터, 빅테크·클라우드, 사이버 보안 등 주요 IT·테크 동향을 정리합니다.
+- [보안 동향](https://blog.hoduri.com/category/security-news/): 매일 아침 금융·기업 침해사고, AI 기반 공격과 방어 기술, 취약점·보안 정책과 공개 SW 패치 가이드를 정리합니다.
+- [자격증](https://blog.hoduri.com/category/certifications/): AI · 보안 · 거버넌스 · 클라우드 자격증을 공개 위키 형식으로 비교하고 학습 순서를 안내합니다.
+- [Rust](https://blog.hoduri.com/category/rust/): 소유권(Ownership) · 빌림(Borrowing) · 라이프타임(Lifetime) 등 Rust 핵심 규칙을 실제 컴파일러 에러 메시지와 실행 예제로 정리하는 학습 노트입니다.
+- [Go](https://blog.hoduri.com/category/go/): 고루틴(Goroutine) · 채널(Channel) · select · context로 동시성을 다루는 방법과 데이터 레이스 탐지 사례를 실행 예제로 정리하는 학습 노트입니다.
+- [GitHub 트렌딩](https://blog.hoduri.com/category/github-trending/): 매주 GitHub Trending Weekly에서 가장 많은 관심을 받은 오픈소스 프로젝트 TOP 10을 정리합니다.
+
+## 대표 문서
+
+### 자격증 위키
+
+- [2026 AI · 보안 · 거버넌스 자격증 한눈에 보기 (전체 로드맵)](https://blog.hoduri.com/cert-wiki-roadmap-2026/): 무료 수료증·배지, 정식 AI 자격증, AI 보안·거버넌스 3계층 로드맵과 목적별 추천 준비 순서.
+- [2026 AI 자격증 · 무료 수료증 총정리 (OpenAI·Anthropic·MS·AWS·AICE)](https://blog.hoduri.com/ai-certs-free-badges-2026/): 무료 AI 자격증 7종 팩트체크와 개인 응시 가능한 정식 AI 자격증 5종 비교.
+- [AI 보안 · 거버넌스 자격증 가이드 (AIGP · ISO/IEC 42001 · 국내 보안)](https://blog.hoduri.com/ai-security-governance-certs-2026/): IAPP AIGP(BoK v2.1), ISO/IEC 42001(AIMS), 정보보안기사·CPPG·ADsP 비교.
+- [2026 클라우드 자격증 테크트리 (AWS · Azure · GCP · 쿠버네티스)](https://blog.hoduri.com/cloud-cert-techtree-2026/): AWS·Azure·GCP·CNCF 클라우드 자격증 4단계 로드맵과 시험 코드·응시료·갱신 제도 비교.
+
+### 보안 · 패치 가이드
+
+- [웹서버·무료 WAS EOS 및 최신 보안 패치·업그레이드 총정리 (2026년 12월)](https://blog.hoduri.com/web-was-eos-patch-guide-2026/): Apache httpd, Nginx, Tomcat, Jetty, WildFly, Open Liberty, Payara의 EOS 현황과 CVE·패치 명령·롤백 절차, Java4Shell(CVE-2026-114938) JDK 대응.
+
+### Rust · Go 실전 연재
+
+- [Rust 기초 #0] 완전 초보를 위한 기본 문법·예제 가이드](https://blog.hoduri.com/rust-basics-syntax-00/): 설치부터 변수·타입·함수·구조체·Option/Result까지 예제 중심 Rust 입문.
+- [Rust 입문 #1] 소유권(Ownership)·빌림(Borrowing)·라이프타임 한 번에 감 잡기](https://blog.hoduri.com/rust-ownership-borrowing-01/): Move/Copy, 빌림 규칙, 컴파일러 에러 E0382·E0499·E0502, 라이프타임 'a.
+- [Rust 실전 #2] 파일 I/O·JSON·HTTP 요청으로 미니 CLI 도구 만들기](https://blog.hoduri.com/rust-io-http-cli-02/): std::fs, serde·serde_json, reqwest로 로컬 JSON Todo CLI 만들기.
+- [Rust 실전 #3] thiserror·anyhow 에러 설계와 단위·통합 테스트 완전 정복](https://blog.hoduri.com/rust-error-testing-03/): thiserror·anyhow 에러 설계와 #[cfg(test)] 단위 테스트·tests/ 통합 테스트.
+- [Go 기초 #0] 완전 초보를 위한 기본 문법·예제 가이드](https://blog.hoduri.com/go-basics-syntax-00/): 설치부터 변수·타입·함수·슬라이스·맵·구조체·에러 처리까지 예제 중심 Go 입문.
+- [Go 입문 #1] 고루틴(Goroutine)·채널(Channel)·select로 동시성 한 번에 감 잡기](https://blog.hoduri.com/go-goroutine-channel-01/): WaitGroup, 채널과 close 원칙, context 타임아웃, 데이터 레이스(-race) 탐지.
+- [Go 실전 #2] 파일 I/O·JSON·HTTP 서버/클라이언트로 미니 API 만들기](https://blog.hoduri.com/go-io-http-cli-02/): 표준 라이브러리만으로 파일 I/O·JSON·net/http Todo REST API와 httptest.
+- [Go 실전 #3] 에러 래핑(%w·errors.Is)과 테이블 기반 테스트·벤치마크](https://blog.hoduri.com/go-error-testing-03/): fmt.Errorf %w, errors.Is·errors.As, t.Run 테이블 테스트, b.Loop() 벤치마크.
+
+### GitHub 트렌딩
+
+- [GitHub 트렌딩 2026년 12월 4주차 주간 인기 프로젝트 TOP 10](https://blog.hoduri.com/github-trending-weekly-20261225/): 2026-12-25 기준 GitHub Trending Weekly TOP 10과 프로젝트별 상세 설명.
+
+### 최신 데일리 브리핑
+
+- [AI 뉴스 2026년 12월 25일](https://blog.hoduri.com/ai-news-20261225/): 오픈AI EIM-1 사후 조사, 메타 스마트 안경 판매 금지, 국내 AI 비서 멀티 모델 전략.
+- [IT 뉴스 2026년 12월 25일](https://blog.hoduri.com/it-news-20261225/): 메모리 LTA 전망, 2027년 맞춤형 AI 칩 전망, 삼성전자 HBM4E·테일러 팹 계획.
+- [보안 동향 2026년 12월 25일](https://blog.hoduri.com/security-news-20261225/): KISA 연말연시 보안 권고, CISA KEV 긴급 등재, PHP 8.2~8.6 긴급 패치 가이드.
+
+### 사이트 안내
+
+- [소개](https://blog.hoduri.com/about/): 호호아빠 블로그가 다루는 내용과 운영 방식.
+- [개인정보처리방침](https://blog.hoduri.com/privacy/): 방문자 정보 처리와 제3자 광고·쿠키 관련 안내.
+
+## 사이트 피드 및 색인
+
+- [sitemap.xml](https://blog.hoduri.com/sitemap.xml)
+- [feed.xml](https://blog.hoduri.com/feed.xml)
+- [robots.txt](https://blog.hoduri.com/robots.txt)

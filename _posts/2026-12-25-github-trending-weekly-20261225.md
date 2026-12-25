@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[GitHub 트렌딩] 2026년 12월 4주차 주간 인기 프로젝트 TOP 10"
+description: "[GitHub 트렌딩] 2026년 12월 4주차 GitHub Trending Weekly 인기 오픈소스 TOP 10을 정리했습니다. 코딩 에이전트와 AI 스킬 생태계, Rust+GPUI 앱 Argus, NVIDIA garak LLM 취약점 스캐너, Immich까지 소개합니다."
 date: 2026-12-25 20:25:00 +0900
 future: false
 categories: ["GitHub 트렌딩"]

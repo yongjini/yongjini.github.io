@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[Go 실전 #3] 에러 래핑(%w·errors.Is)과 테이블 기반 테스트·벤치마크"
+description: "[Go 실전 #3] Go의 error를 값으로 다루는 에러 설계 가이드. fmt.Errorf의 %w로 원인을 연결하고 errors.Is·errors.As로 판별하는 법, t.Run 테이블 기반 테스트, Benchmark*·b.Loop() 벤치마크를 정리했습니다."
 date: 2026-12-25 08:36:00 +0900
 categories: ["Go"]
 tags: ["Go", "에러처리", "errors", "테스트", "테이블테스트", "벤치마크"]

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[Go 실전 #2] 파일 I/O·JSON·HTTP 서버/클라이언트로 미니 API 만들기"
+description: "[Go 실전 #2] Go 표준 라이브러리만으로 파일 I/O, JSON 직렬화, net/http 서버·클라이언트를 익히고 Todo REST API 미니 프로젝트를 완성합니다. 타임아웃 있는 HTTP 클라이언트와 httptest 자동 테스트까지 실행 결과와 함께 다룹니다."
 date: 2026-12-24 21:21:00 +0900
 categories: ["Go"]
 tags: ["Go", "파일IO", "JSON", "net/http", "REST", "API"]

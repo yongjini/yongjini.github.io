@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[보안 가이드] 웹서버·무료 WAS EOS 및 최신 보안 패치·업그레이드 총정리 (2026년 12월)"
+description: "[보안 가이드] 2026년 12월 기준 Apache httpd 2.4.72, Nginx 1.30.9·1.31.11, Tomcat 11.0.30 등 웹서버·무료 WAS의 EOS 현황과 보안 패치 명령·롤백 절차, Java4Shell(CVE-2026-114938) JDK 대응을 정리했습니다."
 date: 2026-12-24 23:30:00 +0900
 categories: ["보안 동향"]
 tags: ["보안", "EOS", "패치", "Apache", "Nginx", "Tomcat", "WAS"]

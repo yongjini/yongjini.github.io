@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[Rust 기초 #0] 완전 초보를 위한 기본 문법·예제 가이드"
+description: "[Rust 기초 #0] Rust 입문자를 위한 기본 문법 가이드. 설치와 Hello World부터 let·mut·타입·조건문·반복문·함수·배열·벡터·구조체·impl·Option/Result까지 11개 절의 예제와 실행 결과로 정리하고 장바구니 할인 계산기로 마무리합니다."
 date: 2026-12-24 19:50:00 +0900
 categories: ["Rust"]
 tags: ["Rust", "기초문법", "문법", "입문", "예제"]

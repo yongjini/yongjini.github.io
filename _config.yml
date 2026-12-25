@@ -16,10 +16,10 @@ timezone: Asia/Seoul
 
 title: 호호아빠 # the main title
 
-tagline: 매일 아침 AI · IT · 보안 동향과 자격증 위키 # it will display as the subtitle
+tagline: AI · IT · 보안 동향, 자격증 위키, Rust·Go, GitHub 트렌딩 # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  매일 아침 AI · IT · 보안업계 동향과 자격증 위키를 정리합니다.
+  매일 아침 AI · IT · 보안업계 동향과 공개 SW 패치 가이드, 자격증 위키, Rust·Go 실전 연재, 주간 GitHub 트렌딩 TOP 10을 정리합니다.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
@@ -43,7 +43,7 @@ social:
 
 # Site Verification Settings
 webmaster_verifications:
-  google: # fill in your Google verification code
+  google: "_G3MxC3cGf8mls3_6PMEtTFwKtdMZlrUFcyg--r2xxs" # Google Search Console HTML tag verification
   bing: # fill in your Bing verification code
   alexa: # fill in your Alexa verification code
   yandex: # fill in your Yandex verification code

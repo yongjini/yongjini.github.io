@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[Rust 실전 #3] thiserror·anyhow 에러 설계와 단위·통합 테스트 완전 정복"
+description: "[Rust 실전 #3] Result<T, E>를 타입으로 다루는 Rust 에러 설계 가이드. 라이브러리용 thiserror와 애플리케이션용 anyhow의 .context로 원인을 추적하고, #[cfg(test)] 단위 테스트와 tests/ 통합 테스트로 검증합니다."
 date: 2026-12-25 08:35:00 +0900
 categories: ["Rust"]
 tags: ["Rust", "에러처리", "thiserror", "anyhow", "테스트", "단위테스트", "통합테스트"]

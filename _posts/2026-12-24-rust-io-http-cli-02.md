@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[Rust 실전 #2] 파일 I/O·JSON·HTTP 요청으로 미니 CLI 도구 만들기"
+description: "[Rust 실전 #2] std::fs와 BufReader로 파일을 읽고 쓰고, serde·serde_json으로 JSON을 다루며, reqwest blocking 클라이언트로 HTTP 요청을 보내는 방법을 익혀 로컬 JSON 할 일(Todo) CLI 미니 프로젝트를 완성합니다."
 date: 2026-12-24 21:20:00 +0900
 categories: ["Rust"]
 tags: ["Rust", "파일IO", "JSON", "serde", "HTTP", "reqwest", "CLI"]

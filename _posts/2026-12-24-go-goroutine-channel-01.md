@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[Go 입문 #1] 고루틴(Goroutine)·채널(Channel)·select로 동시성 한 번에 감 잡기"
+description: "[Go 입문 #1] Go 동시성의 뼈대인 고루틴(Goroutine)·WaitGroup·채널(Channel)·select·context를 예제로 정리합니다. 채널 종류와 close 원칙, 타임아웃 취소, 고루틴 누수와 데이터 레이스(-race) 탐지까지 다룹니다."
 date: 2026-12-24 20:01:00 +0900
 categories: ["Go"]
 tags: ["Go", "Goroutine", "Channel", "Concurrency", "Context"]

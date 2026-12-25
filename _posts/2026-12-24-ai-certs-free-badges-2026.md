@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[자격증 위키] 2026 AI 자격증 · 무료 수료증 총정리 (OpenAI·Anthropic·MS·AWS·AICE)"
+description: "[자격증 위키] 2026년 12월 기준으로 SNS 화제 '무료 AI 자격증 7종'을 팩트체크하고, OpenAI·Anthropic 인증 현황과 개인 응시 가능한 정식 AI 자격증 5종(AWS AI Practitioner·MS AI-901·AICE·ADsP)을 비교합니다."
 date: 2026-12-24 16:30:00 +0900
 categories: ["자격증"]
 image:

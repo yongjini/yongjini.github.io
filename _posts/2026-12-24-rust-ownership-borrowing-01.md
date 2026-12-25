@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "[Rust 입문 #1] 소유권(Ownership)·빌림(Borrowing)·라이프타임 한 번에 감 잡기"
+description: "[Rust 입문 #1] GC 없이도 메모리 안전성을 지키는 Rust의 소유권(Ownership)·빌림(Borrowing)·라이프타임(Lifetime)을 정리합니다. 빌림 규칙 2가지와 E0382·E0499·E0502 에러 읽는 법, 라이프타임 'a를 최소 예제로 설명합니다."
 date: 2026-12-24 20:00:00 +0900
 categories: ["Rust"]
 tags: ["Rust", "Ownership", "Borrowing", "Lifetime", "메모리안전성"]

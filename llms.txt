@@ -14,6 +14,7 @@
 - [Go](https://blog.hoduri.com/category/go/): 고루틴(Goroutine) · 채널(Channel) · select · context로 동시성을 다루는 방법과 데이터 레이스 탐지 사례를 실행 예제로 정리하는 학습 노트입니다.
 - [GitHub 트렌딩](https://blog.hoduri.com/category/github-trending/): 매주 GitHub Trending Weekly에서 가장 많은 관심을 받은 오픈소스 프로젝트 TOP 10을 정리합니다.
 - [오픈소스 추천](https://blog.hoduri.com/category/github-picks/): 써 볼 만한 오픈소스 프로젝트를 골라 기능, 설치 방법, 보안·운영 주의점과 실무 인사이트를 정리합니다.
+- [무료 학습](https://blog.hoduri.com/category/free-learning/): 무료 강의·자기계발 사이트의 실제 무료 범위와 가입 조건을 공식 정보로 팩트체크해 소개합니다.
 
 ## 대표 문서
 
@@ -46,6 +47,10 @@
 ### 오픈소스 추천
 
 - [Homedroid — 안 쓰는 안드로이드 폰을 루팅 없는 홈 서버로 (2.1.0 한국어 지원)](https://blog.hoduri.com/homedroid-android-home-server/): 오픈소스 추천 — 구형 안드로이드 폰을 Jellyfin·Immich·NAS·로컬 AI 홈 서버로 바꾸는 오픈소스의 기능, 설치법, 보안 주의점.
+
+### 무료 학습
+
+- [강의팔이가 절대 알면 안 되는 무료 자기계발 사이트 Top 5 (2026 팩트체크)](https://blog.hoduri.com/free-self-improvement-sites-top5/): EBS 비즈니스 리뷰·SNUON·온국민평생배움터(구 늘배움)·네이버 비즈니스 스쿨·GSEEK 5곳의 무료 범위, 유료 조건, 가입 방법과 목적별 활용 조합.
 
 ### 최신 데일리 브리핑
 

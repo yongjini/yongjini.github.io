@@ -1,7 +1,7 @@
 ---
 title: 개인정보처리방침
 icon: fas fa-user-shield
-order: 12
+order: 13
 ---
 
 호호아빠 블로그(이하 "블로그", https://blog.hoduri.com/)는 방문자의 개인정보를 소중히 여기며, 아래와 같이 개인정보처리방침을 안내합니다.

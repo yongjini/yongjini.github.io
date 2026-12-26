@@ -1,0 +1,27 @@
+---
+layout: page
+title: 무료 학습
+icon: fas fa-graduation-cap
+order: 9
+permalink: /category/free-learning/
+---
+<p class="category-intro">돈을 내지 않고도 들을 수 있는 <strong>무료 강의·자기계발 사이트</strong>를 직접 확인한 무료 범위와 가입 조건, 활용 팁까지 팩트체크해 소개하는 곳입니다.</p>
+
+{% assign category_posts = site.categories['무료 학습'] %}
+{% unless category_posts %}{% assign category_posts = "" | split: "" %}{% endunless %}
+{% assign category_posts = category_posts | sort: "date" | reverse %}
+<div class="category-list">
+  {% for post in category_posts %}
+  <article class="category-item">
+    {% assign post_image = post.image.path | default: post.image %}
+    {% if post_image %}
+    <a class="category-thumb" href="{{ site.baseurl }}{{ post.url }}"><img src="{{ site.baseurl }}{{ post_image }}" alt="{{ post.title }}" /></a>
+    {% endif %}
+    <div class="category-info">
+      <h2><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h2>
+      <p class="category-meta">{{ post.date | date: "%Y년 %m월 %d일" }}</p>
+      <p class="category-summary">{{ post.content | strip_html | normalize_whitespace | truncate: 140 }}</p>
+    </div>
+  </article>
+  {% endfor %}
+</div>

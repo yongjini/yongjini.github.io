@@ -54,6 +54,7 @@
 - [NVIDIA/garak — LLM을 직접 공격해 약점을 찾는 오픈소스 레드티밍 스캐너](https://blog.hoduri.com/nvidia-garak-llm-vulnerability-scanner/): 오픈소스 추천 — 190+ 프로브로 프롬프트 인젝션·탈옥·데이터 유출을 점검하는 LLM 취약점 스캐너, generators·probes·detectors 구조, 설치·실행 명령과 JSONL 리포트 해석, 보안 주의점.
 - [baidu/Unlimited-SVG — 이미지 한 장을 편집 가능한 SVG로 다시 그리는 3B MoE 모델](https://blog.hoduri.com/baidu-unlimited-svg-image-to-svg/): 오픈소스 추천 — DeepSeek-OCR 기반 이미지→편집 가능 SVG 변환 모델, 1,024 비전 토큰·0.5B 활성 파라미터, Unlimited SVG Bench 3위, HF 데모·Transformers·vLLM 사용법과 보안 주의점.
 - [Filee — 끌어서 놓으면 300+ 포맷으로 변환되는 무료 오픈소스 파일 변환기 (HWP·HWPX 지원)](https://blog.hoduri.com/knifelemon-filee-offline-file-converter/): 오픈소스 추천 — 커서 옆 도넛 드래그 UI로 300+ 포맷을 오프라인 변환, HWP/HWPX·PDF·DOCX, 선택 엔진, CLI·감시 폴더, macOS 미공증·Windows CET·GPO 주의점.
+- [Blood Browser — Chromium 없이 Blood로 새로 만든 26MB 단일 파일 헤드리스 브라우저 (Playwright·Puppeteer·Selenium·MCP)](https://blog.hoduri.com/blood-browser-lightweight-headless-browser/): 오픈소스 추천 — Chromium 없이 Blood 언어로 작성한 26MB 헤드리스 브라우저, 크롤링 벤치마크·CDP·WebDriver·MCP 지원, 설치법과 보안 주의점.
 
 ### 무료 학습
 

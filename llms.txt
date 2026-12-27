@@ -58,6 +58,7 @@
 - [Dynamic Immunity — AI가 미탐·오탐을 분석해 방어 규칙을 제안하는 오픈소스 AI 런타임 방어 엔진 (Coraza WAF·Claude Code 훅·MCP 프록시)](https://blog.hoduri.com/dynamic-immunity-ai-runtime-defense/): 오픈소스 추천 — 요청 경로는 결정론적 규칙, AI는 규칙 제안과 재현·검증, 번들 Coraza 3.8.1+OWASP CRS 4.31.0, 워크로드별 연동, 데모 대시보드·설치법과 pre-release 보안 주의점.
 - [open-appsec — 머신러닝 2단계 탐지로 OWASP Top 10·제로데이를 막는 오픈소스 웹·API 보안 엔진 (WAF·NGINX·Kong·Kubernetes)](https://blog.hoduri.com/openappsec-ml-waf-api-security/): 오픈소스 추천 — 오프라인 지도 모델+실시간 비지도 모델 2단계 ML 탐지, basic·advanced 모델, Linux·Docker·Kubernetes Helm 설치, detect→prevent 전환과 보안 주의점.
 - [Stop-Artex-Against — AI 공격 에이전트(ARTEX·Cairn·PentAGI·HexStrike)에 맞선 오픈 방어 키트 (10계층 점검 프롬프트·로그 헌터·7종 웹서버 디코이·412 IOC)](https://blog.hoduri.com/stop-artex-against-agentic-defense/): 오픈소스 추천 — 에이전틱 공격 프레임워크에 맞선 오픈 방어 모음, PROMPT.md 10계층 읽기 전용 감사, artex_hunt·rotation_hunt·llm_gateway_hunt, Sigma·Suricata·YARA·ThreatDefence 룰, 412 IOC, 에뮬레이터 스코어카드와 주의점.
+- [Presidio — 텍스트·이미지·정형 데이터에서 개인정보(PII)를 탐지·비식별화하는 오픈소스 프레임워크 (Microsoft → Data Privacy Stack · 2.2.366)](https://blog.hoduri.com/presidio-pii-detection-anonymization/): 오픈소스 추천 — Analyzer·Anonymizer·Image Redactor·Structured 모듈, Python·Docker 사용법, LLM 가드레일·RAG 전처리, 한국어 인식기 5종 비활성·한국 계좌번호 인식기 부재 등 주의점.
 
 ### 무료 학습
 

@@ -56,6 +56,7 @@
 - [Filee — 끌어서 놓으면 300+ 포맷으로 변환되는 무료 오픈소스 파일 변환기 (HWP·HWPX 지원)](https://blog.hoduri.com/knifelemon-filee-offline-file-converter/): 오픈소스 추천 — 커서 옆 도넛 드래그 UI로 300+ 포맷을 오프라인 변환, HWP/HWPX·PDF·DOCX, 선택 엔진, CLI·감시 폴더, macOS 미공증·Windows CET·GPO 주의점.
 - [Blood Browser — Chromium 없이 Blood로 새로 만든 26MB 단일 파일 헤드리스 브라우저 (Playwright·Puppeteer·Selenium·MCP)](https://blog.hoduri.com/blood-browser-lightweight-headless-browser/): 오픈소스 추천 — Chromium 없이 Blood 언어로 작성한 26MB 헤드리스 브라우저, 크롤링 벤치마크·CDP·WebDriver·MCP 지원, 설치법과 보안 주의점.
 - [Dynamic Immunity — AI가 미탐·오탐을 분석해 방어 규칙을 제안하는 오픈소스 AI 런타임 방어 엔진 (Coraza WAF·Claude Code 훅·MCP 프록시)](https://blog.hoduri.com/dynamic-immunity-ai-runtime-defense/): 오픈소스 추천 — 요청 경로는 결정론적 규칙, AI는 규칙 제안과 재현·검증, 번들 Coraza 3.8.1+OWASP CRS 4.31.0, 워크로드별 연동, 데모 대시보드·설치법과 pre-release 보안 주의점.
+- [open-appsec — 머신러닝 2단계 탐지로 OWASP Top 10·제로데이를 막는 오픈소스 웹·API 보안 엔진 (WAF·NGINX·Kong·Kubernetes)](https://blog.hoduri.com/openappsec-ml-waf-api-security/): 오픈소스 추천 — 오프라인 지도 모델+실시간 비지도 모델 2단계 ML 탐지, basic·advanced 모델, Linux·Docker·Kubernetes Helm 설치, detect→prevent 전환과 보안 주의점.
 
 ### 무료 학습
 

@@ -39,6 +39,8 @@
 - [Go 입문 #1] 고루틴(Goroutine)·채널(Channel)·select로 동시성 한 번에 감 잡기](https://blog.hoduri.com/go-goroutine-channel-01/): WaitGroup, 채널과 close 원칙, context 타임아웃, 데이터 레이스(-race) 탐지.
 - [Go 실전 #2] 파일 I/O·JSON·HTTP 서버/클라이언트로 미니 API 만들기](https://blog.hoduri.com/go-io-http-cli-02/): 표준 라이브러리만으로 파일 I/O·JSON·net/http Todo REST API와 httptest.
 - [Go 실전 #3] 에러 래핑(%w·errors.Is)과 테이블 기반 테스트·벤치마크](https://blog.hoduri.com/go-error-testing-03/): fmt.Errorf %w, errors.Is·errors.As, t.Run 테이블 테스트, b.Loop() 벤치마크.
+- [Rust 실전 #4] tokio async/await·JoinSet·Semaphore로 동시 요청 제한과 우아한 종료까지](https://blog.hoduri.com/rust-async-tokio-semaphore-04/): tokio async/await, JoinSet, Semaphore 동시 요청 제한, timeout·CancellationToken·SIGTERM Graceful Shutdown.
+- [Go 실전 #4] errgroup·워커 풀·레이트 리미터·Graceful Shutdown으로 동시성 파이프라인 완성](https://blog.hoduri.com/go-errgroup-worker-pool-04/): golang.org/x/sync/errgroup, 채널 기반 워커 풀, x/time/rate 레이트 리미터, signal.NotifyContext·http.Server.Shutdown 우아한 종료.
 
 ### GitHub 트렌딩
 

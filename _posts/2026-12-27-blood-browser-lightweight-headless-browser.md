@@ -15,7 +15,7 @@ permalink: /blood-browser-lightweight-headless-browser/
 
 저장소 설명은 **"A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"** 입니다. 웹 크롤러 회사 [Context.dev](https://context.dev)가 "크롤러를 훨씬 적은 자원으로 더 빠르게 돌릴 수 있을까"를 실험하려고 만든 브라우저로, 2026-12-26 07:36 KST 저장소가 생긴 뒤 하루 반 만에 GitHub 별 **2,570개**를 모았습니다. 기존 Playwright·Puppeteer·Selenium 스크립트는 접속 한 줄만 바꾸면 그대로 돌아가고, Claude Code·Codex·Cursor가 쓰는 **MCP 서버**도 내장돼 있습니다.
 
-> **이미지 안내**: 맨 위 배너는 저장소 `docs/assets/banner.png`(3200×840)를 그대로 쓴 공식 배너입니다. 붉은 배경에 도트(픽셀) 레트로 스타일로 **Context.dev** 로고와 **Blood Browser** 문구, 피 한 방울 행성과 브라우저 창 아이콘이 그려져 있습니다. GitHub OpenGraph 카드(별도로 내려받은 `blood-browser-og.png`)에는 Contributors 27 · Issues 19 · Stars 2k · Forks 155가 찍혀 있는데, 이는 카드가 생성·캐시된 시점의 스냅샷이라 아래 API 조회 값과 조금 다릅니다.
+> **이미지 안내**: 맨 위 배너는 저장소 `docs/assets/banner.png`(3200×840) 공식 배너입니다. 블로그 대표 이미지 칸(40:21)에서 좌우가 잘리지 않도록 원본 위아래에 배경색을 이어 붙여 3200×1680(40:21)으로 맞췄고, 그림 내용은 원본 그대로입니다. 붉은 배경에 도트(픽셀) 레트로 스타일로 **Context.dev** 로고와 **Blood Browser** 문구, 피 한 방울 행성과 브라우저 창 아이콘이 그려져 있습니다. GitHub OpenGraph 카드(별도로 내려받은 `blood-browser-og.png`)에는 Contributors 27 · Issues 19 · Stars 2k · Forks 155가 찍혀 있는데, 이는 카드가 생성·캐시된 시점의 스냅샷이라 아래 API 조회 값과 조금 다릅니다.
 
 ## 3줄 핵심 요약
 

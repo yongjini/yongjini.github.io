@@ -248,7 +248,7 @@ npx skills@1.10.1 add https://github.com/mattpocock/skills/tree/<full-sha>/skill
 - **모델이 스스로 부르는 스킬이 11개나 됩니다.** `tdd`·`diagnosing-bugs`·`code-review`·`grilling` 같은 모델 호출 스킬은 사용자가 부를 수도 있지만 에이전트가 자동으로 꺼내 쓰기도 합니다. 자동 호출이 부담스러우면 해당 스킬을 설치 목록에서 빼거나 `disable-model-invocation` 설정을 켜세요. 반대로 사용자 호출 16개는 사람이 부르지 않으면 실행되지 않습니다.
 - **`npx skills`는 제3자 CLI입니다.** Vercel Labs의 `skills` CLI를 `npx`로 내려받아 실행합니다. 특정 SHA를 고정(`--copy`)하고 `skills-lock.json`을 커밋 관리하세요. 처음 쓰는 스킬은 샌드박스나 테스트 저장소에서 먼저 돌려 보는 편이 좋습니다.
 - **릴리스 태그와 `main`은 다릅니다.** 최신 릴리스는 `v1.3.2`(2026-10-29)이지만 `main`은 그 뒤 77커밋 앞서 있고, 2026-12-28 06:33 KST에도 커밋이 들어왔습니다. `skills.sh`는 저장소의 파일을 그대로 가져옵니다. 재현성이 필요하면 SHA 고정을 쓰세요.
-- **템플릿이 바뀌면 설정을 새로 받으세요.** CHANGELOG v1.3.2 항목은 여러 번 "Re-run `/setup-matt-pocock-skills` to refresh `docs/agents/`"라고 말합니다. 스킬은 플러그인으로 최신이 되지만, 저장소에 써 둔 `docs/agents/*.md`는 다시 실행해야 갱신됩니다.
+- **템플릿이 바뀌면 설정을 새로 받으세요.** CHANGELOG v1.3.2 항목은 "Re-run /setup-matt-pocock-skills to refresh docs/agents/"를 다시 실행하라는 문장을 여러 곳에 넣고 있습니다. 스킬은 플러그인으로 최신이 되지만, 저장소에 써 둔 `docs/agents/*.md`는 다시 실행해야 갱신됩니다.
 - **서브에이전트의 컨텍스트.** 저장소 AGENTS.md는 "서브에이전트를 부르는 스킬은 반드시 **새 컨텍스트 창**으로 시작하라고 말하라"고 적습니다. Codex처럼 부모 대화를 기본으로 fork하는 하네스는 컨텍스트 절약이라는 서브에이전트의 취지를 지워 버립니다.
 - **`improve-codebase-architecture`는 HTML에 외부 CDN을 씁니다.** 리포트는 임시 폴더에 자체 HTML로 쓰이는데, 스타일에 Tailwind CDN, 그림에 Mermaid CDN을 씁니다. 사내망에서 CDN이 막히면 그림이 안 그려질 수 있습니다.
 - **보안·비밀.** `diagnosing-bugs`는 명령 출력·트레이스의 비밀을 `<REDACTED>`로 지우라고 요구하고, `handoff`도 API 키·비밀번호·개인정보를 지우라고 합니다. 그러나 스킬은 지침일 뿐 강제 장치는 아닙니다. 스킬이 요구하는 도구·권한을 확인하고, 사내 규정상 외부 도구·API에 코드가 나가면 안 되는 환경이면 어떤 에이전트·모델로 도는지 먼저 확인하세요.

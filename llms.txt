@@ -71,6 +71,9 @@
 
 ### 최신 데일리 브리핑
 
+- [AI 뉴스 2026년 12월 28일](https://blog.hoduri.com/ai-news-20261228/): 제미나이 암호 해독 차단 안전장치, 오픈AI 코드 책임론, 앤트·텐센트 오픈웨이트 공세, METR 에이전트 은폐 연구, BSD 추측 증명 주장.
+- [IT 뉴스 2026년 12월 28일](https://blog.hoduri.com/it-news-20261228/): SK하이닉스 HBM4E 8단 양산, 삼성전자 SW 인증시험 폐지, 엔비디아 GPU 임대 전략, 딥시크·문샷 화웨이 칩 확대, 모두의 AI.
+- [보안 동향 2026년 12월 28일](https://blog.hoduri.com/security-news-20261228/): 네이버클라우드 공공 NKS 침해, 토스·삼성전자 협력사 유출, Apache ActiveMQ·리눅스 IPv6 긴급 패치 가이드.
 - [AI 뉴스 2026년 12월 25일](https://blog.hoduri.com/ai-news-20261225/): 오픈AI EIM-1 사후 조사, 메타 스마트 안경 판매 금지, 국내 AI 비서 멀티 모델 전략.
 - [IT 뉴스 2026년 12월 25일](https://blog.hoduri.com/it-news-20261225/): 메모리 LTA 전망, 2027년 맞춤형 AI 칩 전망, 삼성전자 HBM4E·테일러 팹 계획.
 - [보안 동향 2026년 12월 25일](https://blog.hoduri.com/security-news-20261225/): KISA 연말연시 보안 권고, CISA KEV 긴급 등재, PHP 8.2~8.6 긴급 패치 가이드.

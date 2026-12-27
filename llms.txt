@@ -63,6 +63,7 @@
 - [Google OR-Tools — 근무표·배송 경로·예산 배분을 푸는 구글의 최적화 툴킷 (CP-SAT·Routing·MIP · ★ 15.7k · Apache-2.0)](https://blog.hoduri.com/google-or-tools-optimization-guide/): 오픈소스 추천 — 직원 근무표(CP-SAT)·배송 경로(CVRP)·예산 배분(MIP) 실전 활용법, 문제 유형별 솔버 선택 가이드, 실제 실행 검증한 Python 예제 3선, v9.15 변경점·주의점.
 - [Agent Sprite Forge — 프롬프트 한 줄로 픽셀 캐릭터·모션·맵·브라우저에서 플레이하는 HTML 게임까지 만드는 2D 게임 아트 에이전트 스킬 (v1.1.2 · ★ 8.9k · MIT)](https://blog.hoduri.com/agent-sprite-forge-2d-game-art-skills/): 오픈소스 추천 — Claude Code·Codex·Grok·Antigravity용 스킬 5종(키 드로잉 동작·32방향 회전 물체·8방향 캐릭터·탑다운/횡스크롤/HD-2D HTML 게임), AI 4종 조합 비교와 설치법, Windows 11 기준 검증·손과 얼굴 육안 검수 등 주의점.
 - [Decepticon — 인가된 레드팀을 위한 자율 해킹 에이전트 (전문 에이전트 16종 · Kali 샌드박스 · RoE 기계 강제 · ★ 26k · Apache-2.0 · v2.2.2)](https://blog.hoduri.com/decepticon-autonomous-red-team-agent/): 오픈소스 추천 — OPPLAN 기반 자율 킬체인, 킬체인·도메인별 전문 에이전트 16종, 두 개의 망과 Kali 샌드박스 격리, OpenShell RoE 기계 강제(누락 시 fail-closed), XBOW 102/104(98.08%), Docker Compose 설치와 onboard·모델 프로필, v2.2.2(Python LangGraph)와 v3.0.0 Quantum 전환·미출시 데스크톱/모바일 구분, 텔레메트리 기본 basic·HITL/예산 기본 꺼짐·공유 샌드박스 한계·서면 허가 전용 주의점.
+- [mattpocock/skills — '바이브 코딩'이 아닌 실제 엔지니어링을 위한 에이전트 스킬 27종 (Matt Pocock · ★ 358k · MIT · v1.3.2)](https://blog.hoduri.com/mattpocock-skills-for-real-engineers/): 오픈소스 추천 — Matt Pocock이 매일 쓰는 에이전트 스킬 27종(engineering 20·productivity 7, 사용자 호출 16·모델 호출 11): /grill-me·/grill-with-docs 인터뷰, GLOSSARY.md·ADR 공유 언어, /tdd·/diagnosing-bugs 피드백 루프, /improve-codebase-architecture, Claude Code 플러그인·skills.sh·Codex·Copilot·Gemini CLI 설치, /setup-matt-pocock-skills 초기 설정, 중복 설치·자동 호출·주의점.
 
 ### 무료 학습
 

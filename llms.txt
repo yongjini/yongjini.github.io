@@ -60,6 +60,7 @@
 - [Stop-Artex-Against — AI 공격 에이전트(ARTEX·Cairn·PentAGI·HexStrike)에 맞선 오픈 방어 키트 (10계층 점검 프롬프트·로그 헌터·7종 웹서버 디코이·412 IOC)](https://blog.hoduri.com/stop-artex-against-agentic-defense/): 오픈소스 추천 — 에이전틱 공격 프레임워크에 맞선 오픈 방어 모음, PROMPT.md 10계층 읽기 전용 감사, artex_hunt·rotation_hunt·llm_gateway_hunt, Sigma·Suricata·YARA·ThreatDefence 룰, 412 IOC, 에뮬레이터 스코어카드와 주의점.
 - [Presidio — 텍스트·이미지·정형 데이터에서 개인정보(PII)를 탐지·비식별화하는 오픈소스 프레임워크 (Microsoft → Data Privacy Stack · 2.2.366)](https://blog.hoduri.com/presidio-pii-detection-anonymization/): 오픈소스 추천 — Analyzer·Anonymizer·Image Redactor·Structured 모듈, Python·Docker 사용법, LLM 가드레일·RAG 전처리, 한국어 인식기 5종 비활성·한국 계좌번호 인식기 부재 등 주의점.
 - [impeccable — AI 코딩 에이전트의 'AI 슬롭' UI를 잡는 디자인 어휘·Rust 디텍터 엔진 (pbakaus/impeccable · ★ 131k · Apache-2.0)](https://blog.hoduri.com/impeccable-design-vocabulary-coding-agent/): 오픈소스 추천 — 24개 디자인 명령과 63개 규칙 디텍터, 디자인 훅·라이브 모드·Chrome 확장, 설치법·CI(SARIF·Code Quality) 연동, 무료 Open Source와 Pro $20/월 범위, 텔레메트리·훅 권한·빠른 릴리스 주기 주의점.
+- [Google OR-Tools — 근무표·배송 경로·예산 배분을 푸는 구글의 최적화 툴킷 (CP-SAT·Routing·MIP · ★ 15.7k · Apache-2.0)](https://blog.hoduri.com/google-or-tools-optimization-guide/): 오픈소스 추천 — 직원 근무표(CP-SAT)·배송 경로(CVRP)·예산 배분(MIP) 실전 활용법, 문제 유형별 솔버 선택 가이드, 실제 실행 검증한 Python 예제 3선, v9.15 변경점·주의점.
 
 ### 무료 학습
 

@@ -85,7 +85,7 @@ README와 문서 기준으로 Presidio Analyzer는 다음을 모두 인식기로
 | :--- | :--- | :--- |
 | `replace` | 지정한 `new_value`로 바꿈. 값이 없으면 `<PHONE_NUMBER>` 같은 엔티티 이름 | 기본 연산자 |
 | `redact` | PII를 아예 삭제 | |
-| `mask` | `chars_to_mask`·`masking_char`·`from_end`로 일부를 `*` 같은 문자로 가림 | 예: 212-555-5555 → 212-555-**** |
+| `mask` | `chars_to_mask`·`masking_char`·`from_end`로 일부를 `*` 같은 문자로 가림 | 예: `212-555-5555` → `212-555-****` |
 | `hash` | `sha256` 또는 `sha512` 해시 | `md5`는 2.2.358에서 deprecated |
 | `encrypt` / `decrypt` | AES(Rijndael) 암호화 및 `DeanonymizeEngine`으로 복호화 | 키 길이 128/192/256비트. **복호화 가능하므로 가명화에 가깝습니다** |
 | `custom` | 람다 함수 결과로 치환(예: Faker로 가짜 이메일 생성) | 문서에 가명화 샘플 별도 제공 |

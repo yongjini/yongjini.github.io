@@ -222,7 +222,7 @@ SNS에서 **"돈 아끼면서 실력 키우는 교육 사이트 19곳"** 캡처�
 
 ### 14. AI디지털배움터 (디지털배움터) — 전 국민 온·오프라인 AI·디지털 교육
 
-- **공식 주소**: [https://www.xn--2z1bw8k1pjz5ccumkb.kr/main.do](https://www.xn--2z1bw8k1pjz5ccumkb.kr/main.do) (한글 주소: 디지털배움터.kr)
+- **공식 주소**: [AI디지털배움터 공식 홈페이지](https://www.xn--2z1bw8k1pjz5ccumkb.kr/main.do) (한글 주소: 디지털배움터.kr)
 - **운영 주체**: **과학기술정보통신부·한국지능정보사회진흥원(NIA)**이 운영하는 전 국민 AI·디지털 역량 교육 플랫폼입니다.
 - **주요 콘텐츠**: AI 실습형, AI 체험관, AI 콘텐츠, **배움터교육(오프라인)**, 온라인교육, 배움터 찾기, **역량수준 진단**을 제공합니다. 키오스크·앱 체험부터 AI 교육까지 무료입니다.
 - **무료 범위**: 전 국민 대상 **온·오프라인 무료 교육**입니다(회원가입 필요).
@@ -300,7 +300,7 @@ OpenAI Academy의 배지·수료증은 평가 80% 이상 이수 증명일 뿐 **
 - **서울런4050 (서울시평생학습포털)**: [https://sll.seoul.go.kr/](https://sll.seoul.go.kr/)
 - **Kaggle Learn**: [https://www.kaggle.com/learn](https://www.kaggle.com/learn)
 - **EBS AI이솦**: [https://www.ebsai.co.kr/lrnng/alctcr/alctcrListView.do](https://www.ebsai.co.kr/lrnng/alctcr/alctcrListView.do)
-- **AI디지털배움터**: [https://www.xn--2z1bw8k1pjz5ccumkb.kr/main.do](https://www.xn--2z1bw8k1pjz5ccumkb.kr/main.do)
+- **AI디지털배움터**: [AI디지털배움터 공식 홈페이지](https://www.xn--2z1bw8k1pjz5ccumkb.kr/main.do) (디지털배움터.kr)
 - **GSEEK**: [https://www.gseek.kr/](https://www.gseek.kr/)
 - **네이버 비즈니스 스쿨**: [https://bizschool.naver.com/](https://bizschool.naver.com/)
 - **SNUON**: [https://etl.snu.ac.kr/snuon](https://etl.snu.ac.kr/snuon)

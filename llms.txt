@@ -51,6 +51,7 @@
 - [AnythingLLM — 내 문서와 로컬 LLM으로 만드는 올인원 AI 에이전트](https://blog.hoduri.com/anything-llm-local-ai-rag-agent/): 오픈소스 추천 — 문서 RAG, 내장 로컬 LLM 엔진, AI 에이전트·MCP, Docker·데스크톱 설치법과 텔레메트리·보안 주의점.
 - [Synthadoc — 문서를 출처 줄까지 인용하는 셀프호스팅 LLM 위키](https://blog.hoduri.com/synthadoc-self-hosted-llm-wiki/): 오픈소스 추천 — 수집 시점에 Markdown 위키로 컴파일하는 LLM 지식 엔진, 줄 단위 인용·audit.db 감사 로그·v1.6.0 팀 권한·HTTPS, pip·Docker 설치와 보안 주의점.
 - [VoltAgent/claude-code-skills — 공식 팀이 만든 1,800+ AI 에이전트 스킬 모음](https://blog.hoduri.com/claude-code-skills-directory/): 오픈소스 추천 — Anthropic·Google·Vercel·OpenAI·Trail of Bits 등 개발팀 공식 Agent Skill 디렉터리, 도구별 설치 경로·실무 추천 스킬·보안 주의점.
+- [NVIDIA/garak — LLM을 직접 공격해 약점을 찾는 오픈소스 레드티밍 스캐너](https://blog.hoduri.com/nvidia-garak-llm-vulnerability-scanner/): 오픈소스 추천 — 190+ 프로브로 프롬프트 인젝션·탈옥·데이터 유출을 점검하는 LLM 취약점 스캐너, generators·probes·detectors 구조, 설치·실행 명령과 JSONL 리포트 해석, 보안 주의점.
 
 ### 무료 학습
 

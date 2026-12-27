@@ -50,6 +50,7 @@
 - [Alma — Claude Code·Codex를 채팅처럼 읽고 폰에서 응답하는 herdr GUI·AI 에이전트 하네스](https://blog.hoduri.com/alma-ai-agent-harness-herdr-gui/): 오픈소스 추천 — herdr GUI 클라이언트와 독립 AI 에이전트 하네스, 모바일 원격 제어·E2E 암호화, 설치법과 보안 주의점.
 - [AnythingLLM — 내 문서와 로컬 LLM으로 만드는 올인원 AI 에이전트](https://blog.hoduri.com/anything-llm-local-ai-rag-agent/): 오픈소스 추천 — 문서 RAG, 내장 로컬 LLM 엔진, AI 에이전트·MCP, Docker·데스크톱 설치법과 텔레메트리·보안 주의점.
 - [Synthadoc — 문서를 출처 줄까지 인용하는 셀프호스팅 LLM 위키](https://blog.hoduri.com/synthadoc-self-hosted-llm-wiki/): 오픈소스 추천 — 수집 시점에 Markdown 위키로 컴파일하는 LLM 지식 엔진, 줄 단위 인용·audit.db 감사 로그·v1.6.0 팀 권한·HTTPS, pip·Docker 설치와 보안 주의점.
+- [VoltAgent/claude-code-skills — 공식 팀이 만든 1,800+ AI 에이전트 스킬 모음](https://blog.hoduri.com/claude-code-skills-directory/): 오픈소스 추천 — Anthropic·Google·Vercel·OpenAI·Trail of Bits 등 개발팀 공식 Agent Skill 디렉터리, 도구별 설치 경로·실무 추천 스킬·보안 주의점.
 
 ### 무료 학습
 

@@ -1,7 +1,7 @@
 ---
 title: 소개
 icon: fas fa-info-circle
-order: 12
+order: 13
 ---
 
 안녕하세요, **호호아빠**입니다.
@@ -19,6 +19,7 @@ order: 12
 - **GitHub 트렌딩**: 매주 GitHub Trending Weekly 인기 프로젝트 TOP 10
 - **오픈소스 추천**: 써 볼 만한 오픈소스 프로젝트를 골라 기능·설치법·보안 주의점까지 정리한 소개 글
 - **무료 학습**: 돈을 내지 않고 들을 수 있는 무료 강의·자기계발 사이트를 공식 정보로 팩트체크해 소개하는 글
+- **게임 개발**: 무료 3D 캐릭터·게임 UI 레퍼런스, MCP로 연결하는 게임 개발 도구, AI와 함께 만든 미니게임 제작 기록
 
 ### 글 모아 보기
 
@@ -32,6 +33,7 @@ order: 12
 - [GitHub 트렌딩]({{ site.baseurl }}/category/github-trending/)
 - [오픈소스 추천]({{ site.baseurl }}/category/github-picks/)
 - [무료 학습]({{ site.baseurl }}/category/free-learning/)
+- [게임 개발]({{ site.baseurl }}/category/game-dev/)
 - [카테고리별 글]({{ site.baseurl }}/categories/)
 - [아카이브]({{ site.baseurl }}/archives/)
 

@@ -1,0 +1,27 @@
+---
+layout: page
+title: 게임 개발
+icon: fas fa-gamepad
+order: 10
+permalink: /category/game-dev/
+---
+<p class="category-intro">AI와 1인 개발로 <strong>게임을 만드는 과정</strong>에서 쓴 캐릭터·UI·아트 도구와 실전 제작 기록을 모아 두는 곳입니다. 무료 3D 캐릭터·게임 UI 레퍼런스, MCP로 연결하는 게임 개발 도구, 직접 만들어 본 미니게임의 개선기를 다룹니다.</p>
+
+{% assign category_posts = site.categories['게임 개발'] %}
+{% unless category_posts %}{% assign category_posts = "" | split: "" %}{% endunless %}
+{% assign category_posts = category_posts | sort: "date" | reverse %}
+<div class="category-list">
+  {% for post in category_posts %}
+  <article class="category-item">
+    {% assign post_image = post.image.path | default: post.image %}
+    {% if post_image %}
+    <a class="category-thumb" href="{{ site.baseurl }}{{ post.url }}"><img src="{{ site.baseurl }}{{ post_image }}" alt="{{ post.title }}" /></a>
+    {% endif %}
+    <div class="category-info">
+      <h2><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h2>
+      <p class="category-meta">{{ post.date | date: "%Y년 %m월 %d일" }}</p>
+      <p class="category-summary">{{ post.content | strip_html | normalize_whitespace | truncate: 140 }}</p>
+    </div>
+  </article>
+  {% endfor %}
+</div>

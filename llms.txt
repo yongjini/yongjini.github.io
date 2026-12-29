@@ -87,6 +87,7 @@
 - [강의팔이가 절대 알면 안 되는 무료 자기계발 사이트 Top 5 (2026 팩트체크)](https://blog.hoduri.com/free-self-improvement-sites-top5/): EBS 비즈니스 리뷰·SNUON·온국민평생배움터(구 늘배움)·네이버 비즈니스 스쿨·GSEEK 5곳의 무료 범위, 유료 조건, 가입 방법과 목적별 활용 조합.
 - [돈 아끼면서 실력 키우는 무료 교육 사이트 19곳 총정리 (2026 팩트체크)](https://blog.hoduri.com/free-learning-education-sites-19/): STEP·K-MOOC·국민내일배움카드·네이버 부스트코스·OpenAI Academy·Google Skills·Microsoft Learn·KOCW·Claude Academy·하버드 CS50·서울런4050·Kaggle Learn·EBS AI이솦·AI디지털배움터 신규 14곳 상세 소개와 기존 1편 5곳 요약, 자부담·유료 조건·목적별 추천 루트.
 - [oh-my-design.kr — 토스·당근·KRDS 포함 621곳의 DESIGN.md 아카이브](https://blog.hoduri.com/oh-my-design-621-design-md-archive/): 무료(MIT) DESIGN.md 아카이브 621곳(14개 분야)과 npx oh-my-design-cli@latest 설치로 Claude Code·Codex·OpenCode·Cursor에 스킬 33개(공개 12)·서브에이전트 20·DESIGN.md 카탈로그 적용, 원문 URL·읽기 전용 MCP, 비공식 재구성·상표·브랜드 폰트·검증 한계 주의점.
+- [Thiings — 13,000개+ AI 생성 3D 아이콘 컬렉션과 라이선스 총정리](https://blog.hoduri.com/thiings-free-3d-icons-collection/): 13,000개+ AI 생성 3D 아이콘 컬렉션 Thiings(thiings.co). 26개 카테고리와 실제 다운로드로 확인한 1024×1024 투명 PNG, 무료(Personal — 개인·비상업·thiings.co 출처 표기 필수)와 상업용 라이선스(Indie $49·Business $199·Enterprise 문의), My:Thiings 크레딧 생성($0.25/개), 단독 재판매 금지·제3자 상표 주의점.
 
 ### 게임 개발
 

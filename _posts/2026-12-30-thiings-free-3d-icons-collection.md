@@ -86,7 +86,7 @@ permalink: /thiings-free-3d-icons-collection/
 - **배경**: 모서리 픽셀이 `(0, 0, 0, 0)` — **완전 투명**
 - **용량**: 약 1.5MB (1,501,131바이트)
 
-![Thiings(thiings.co/things) 첫 화면 스크린샷 — 상단에 'Search 13000 Thiings' 검색창과 'Request' 버튼, 우측에 all·latest·emojis·animals·vehicles·more 카테고리 탭, 하단에 discover more·download all 버튼이 떠 있고, 밝은 크림색 배경 위에 3D 아이콘 그리드(매트릭스 전광판, 승마 기구, 오바비니아, 전동 칫솔, 연금술 실험실, 동굴 주거지, 명령줄 터미널, 춤추는 로봇, 고뇌하는 얼굴, 사마귀, 가위, 벤저민 프랭클린, 문어, 컴퓨터 마우스, 투탕카멘, 크루아상 도넛, 드래곤 등)가 겹침 없이 펼쳐진 모습](/images/thiings-site-2026-12-30.png)
+![Thiings(thiings.co/things) 첫 화면 스크린샷 — 상단에 'Search 13000 Thiings' 검색창과 'Request' 버튼, 우측에 all·latest·emojis·animals·vehicles·more 카테고리 탭, 하단에 discover more·download all 버튼이 떠 있고, 밝은 크림색 배경 위에 3D 아이콘 그리드(매트릭스 전광판, 승마 기구, 오파비니아, 전동 칫솔, 연금술 실험실, 동굴 주거지, 명령줄 터미널, 춤추는 로봇, 고뇌하는 얼굴, 사마귀, 가위, 벤저민 프랭클린, 문어, 컴퓨터 마우스, 투탕카멘, 크루아상 도넛, 드래곤 등)가 겹침 없이 펼쳐진 모습](/images/thiings-site-2026-12-30.png)
 
 ### 곁들임 기능 — 그리드 말고도 쓸 것이 꽤 됩니다
 

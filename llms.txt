@@ -43,6 +43,8 @@
 - [Go 실전 #3] 에러 래핑(%w·errors.Is)과 테이블 기반 테스트·벤치마크](https://blog.hoduri.com/go-error-testing-03/): fmt.Errorf %w, errors.Is·errors.As, t.Run 테이블 테스트, b.Loop() 벤치마크.
 - [Rust 실전 #4] tokio async/await·JoinSet·Semaphore로 동시 요청 제한과 우아한 종료까지](https://blog.hoduri.com/rust-async-tokio-semaphore-04/): tokio async/await, JoinSet, Semaphore 동시 요청 제한, timeout·CancellationToken·SIGTERM Graceful Shutdown.
 - [Go 실전 #4] errgroup·워커 풀·레이트 리미터·Graceful Shutdown으로 동시성 파이프라인 완성](https://blog.hoduri.com/go-errgroup-worker-pool-04/): golang.org/x/sync/errgroup, 채널 기반 워커 풀, x/time/rate 레이트 리미터, signal.NotifyContext·http.Server.Shutdown 우아한 종료.
+- [Rust 실전 #5] sqlx + SQLite로 Todo CLI 업그레이드 — 커넥션 풀·마이그레이션·트랜잭션](https://blog.hoduri.com/rust-sqlx-sqlite-todo-cli-05/): sqlx 0.9 SqlitePool, sqlx::migrate!, INSERT RETURNING·FromRow, 트랜잭션 롤백, thiserror 에러 매핑, :memory: 테스트.
+- [Go 실전 #5] database/sql + SQLite로 Todo API 업그레이드 — 커넥션 풀·마이그레이션·트랜잭션](https://blog.hoduri.com/go-database-sql-sqlite-todo-api-05/): modernc.org/sqlite, DSN _pragma(WAL·busy_timeout·foreign_keys), PRAGMA user_version 마이그레이션, sql.ErrNoRows·RowsAffected, 트랜잭션 롤백, httptest.
 
 ### GitHub 트렌딩
 

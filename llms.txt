@@ -98,6 +98,9 @@
 
 ### 최신 데일리 브리핑
 
+- [AI 뉴스 2026년 12월 30일](https://blog.hoduri.com/ai-news-20261230/): 구글 제미나이 4 코드 유출과 FBI 수사, 전직 연구원 7명 안전성 진술서, 코덱스 클라우드 아이폰 미리보기, 그록 4.8 비공개 베타.
+- [IT 뉴스 2026년 12월 30일](https://blog.hoduri.com/it-news-20261230/): 삼성 HBM4E 12단 첫 출하·SK하이닉스 8단 조기 양산, 오픈AI 4분기 목표 미달·135억 달러 현금 소진, CXMT 블랙리스트 제외, 카카오 AI '하츠' 베타.
+- [보안 동향 2026년 12월 30일](https://blog.hoduri.com/security-news-20261230/): 식품업계 공급망 해킹·고객 전화번호 유출, MS IIS '네메시스' 웹셸 확산, CISA KEV 4건, Webmin·MongoDB Ops Manager 패치 가이드.
 - [AI 뉴스 2026년 12월 29일](https://blog.hoduri.com/ai-news-20261229/): 클로드 데스크톱 '엄버 핀치' 논란, AI 슈링크플레이션, 개인정보위 에이전틱 AI 안내서, Sand.ai MAGI-2, Senior SWE-bench.
 - [IT 뉴스 2026년 12월 29일](https://blog.hoduri.com/it-news-20261229/): 미국 수출통제법 자동 발효, 마이크론 계약잔액 173조 원, 3D 적층 D램 sHBM, 싱가포르 엔비디아 밀수 기소.
 - [보안 동향 2026년 12월 29일](https://blog.hoduri.com/security-news-20261229/): 카카오클라우드 해킹·GC녹십자 유출, CISA KEV 3건, OpenSSH 10.7·mod_perl 패치 가이드.

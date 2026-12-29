@@ -118,7 +118,7 @@ README는 시스템 설계 기본기를 9개 카테고리로 나눠 각 항목�
 | 🗞️ Must-Read Distributed Systems Papers | 10 | Paxos · MapReduce · The Google File System · Dynamo · Kafka · Spanner · Bigtable · ZooKeeper · The Log-Structured Merge-Tree (LSM-Tree) · The Chubby lock service |
 | **합계** | **27** | 개념 68 + 답변 프레임 1 + 문제 45 + 이 27 = 141, 여기에 README 상단 안내 링크 2개(뉴스레터 bit.ly, 30 Concepts 블로그)를 더하면 143 |
 
-논문 10편 중 4편(Google File System·Spanner·Bigtable·Chubby)은 `static.googleusercontent.com`의 PDF이고, 나머지 6편은 `lamport.azurewebsites.net`(Paxos) · `research.google.com`(MapReduce) · `allthingsdistributed.com`(Dynamo) · `notes.stephenholiday.com`(Kafka) · `usenix.org`(ZooKeeper) · `cs.umb.edu`(LSM-Tree)로 각기 다른 사이트에 흗어져 있습니다. README의 마크다운 링크 143개 중 `http://`는 **1개**(개념 링크 Gossip Protocol · highscalability.com)뿐입니다.
+논문 10편 중 4편(Google File System·Spanner·Bigtable·Chubby)은 `static.googleusercontent.com`의 PDF이고, 나머지 6편은 `lamport.azurewebsites.net`(Paxos) · `research.google.com`(MapReduce) · `allthingsdistributed.com`(Dynamo) · `notes.stephenholiday.com`(Kafka) · `usenix.org`(ZooKeeper) · `cs.umb.edu`(LSM-Tree)로 각기 다른 사이트에 흩어져 있습니다. README의 마크다운 링크 143개 중 `http://`는 **1개**(개념 링크 Gossip Protocol · highscalability.com)뿐입니다.
 
 ### 4. 구현 코드 22파일 833줄 — Java 11 + Python 11
 

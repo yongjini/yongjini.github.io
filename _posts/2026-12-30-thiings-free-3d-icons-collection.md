@@ -60,7 +60,7 @@ permalink: /thiings-free-3d-icons-collection/
 
 ### 아이콘 하나를 열어 보면 — `vaulting-horse` 편
 
-그리드에서 아이콘을 클릭하면 `thiings.co/things/<slug>` 상세 페이지가 열립니다. 예를 들어 승마 기구는 `https://www.thiings.co/things/vaulting-horse`이고, 페이지 제목은 "Vaulting horse 3D Icon — Free PNG Download | Thiings"입니다.
+그리드에서 아이콘을 클릭하면 `thiings.co/things/<slug>` 상세 페이지가 열립니다. 예를 들어 승마 기구는 `https://www.thiings.co/things/vaulting-horse`이고, 페이지 제목은 "Vaulting horse 3D Icon — Free PNG Download"에 사이트 이름 "Thiings"를 붙인 형태입니다.
 
 - 아이콘 이름(`Vaulting horse`)과 태그 칩 `sports · equipment · exercise`
 - 한두 문장짜리 설명(어떤 물건인지, 무엇에 쓰는지)

@@ -128,7 +128,7 @@ Docker 샌드박스나 Kubernetes 포드에서 셸을 돌리고 파일을 쓰게
 
 ### 5. 로컬 모델·사내 게이트웨이와 함께 쓰는 프라이빗 에이전트
 
-모델은 OpenAI 호환 API면 무엇이든 됩니다. 설치 마법사에 Ollama(Qwen3·Gemma), vLLM, MindIE, Rapid-MLX(로컬), OpenRouter, NVIDIA NIM, API Route, Codex CLI, Claude Code OAuth, 그리고 일반 “OpenAI 호환 엔드포인트”가 있습니다. 사내 게이트웨이나 로컬 추론 서버를 `base_url`로 붙이면 데이터가 모델 프로바이더 밖으로 나가지 않는 구성을 만들 수 있습니다. 다만 DeerFlow 자체는 모델이 아니므로, 로컬 LLM 비용·GPU는 별도로 잡아야 합니다.
+모델은 OpenAI 호환 API면 무엇이든 됩니다. 설치 마법사에 Ollama(Qwen3·Gemma), vLLM, MindIE, Rapid-MLX(로컬), OpenRouter, NVIDIA NIM, API Route, Codex CLI, Claude Code OAuth, 그리고 일반 “OpenAI 호환 엔드포인트”가 있습니다. 사내 게이트웨이나 로컬 추론 서버를 `base_url`로 붙이면 데이터가 모델 프로바이더 밖으로 나가지 않는 구성을 만들 수 있습니다. 다만 DeerFlow는 하네스일 뿐 모델 자체는 아니므로, 로컬 LLM의 GPU·운영 비용은 별도로 잡아야 합니다.
 
 ### 6. AI 코딩 에이전트와 이어 붙이기
 
@@ -141,7 +141,7 @@ README는 Claude Code·Codex·Cursor·Windsurf 같은 코딩 에이전트에게 
 - **Docker 경로(권장)**: Docker Engine 또는 Docker Desktop, **Docker Compose v2.24+**(`docker compose version`으로 확인). 더 오래된 Compose는 선택적 `env_file` 문법을 읽지 못합니다.
 - **로컬 경로**: Node.js 22+, pnpm 10.26.2+(프런트엔드 `packageManager`에 고정, Corepack 사용 가능), uv, nginx. 백엔드 배지는 Python 3.12+입니다.
 - **Windows**: 로컬 개발 흐름은 **Git Bash**에서만 지원합니다. 네이티브 `cmd.exe`·PowerShell은 스크립트 때문에 안 되고, WSL도 보장되지 않습니다. Docker 경로를 쓰는 편이 낫습니다.
-- **하드웨어(Docker나 로컬 모두 DeerFlow 본체 기준, 로컬 LLM은 별도)**:
+**하드웨어**는 Docker든 로컬이든 DeerFlow 본체 기준이며(로컬 LLM은 별도), 문서가 안내하는 출발점은 이렇습니다.
 
 | 용도 | 최소 출발점 | 권장 |
 | :--- | :--- | :--- |
@@ -224,7 +224,7 @@ models:
 
 - **스레드·스트리밍·아티팩트**: 대화마다 스레드가 생기고, 응답은 SSE로 흐르며, 생성 파일·할 일 목록·목표 상태가 함께 갱신됩니다. `Steps` 패널에서 툴 호출 과정을 봅니다.
 - **슬래시 명령**: `/goal`(스레드 단위 완료 조건)과 `/compact`(수동 컨텍스트 압축)가 기본입니다. v2.2.0부터 슬래시 메뉴가 이 둘로 줄었고, 스킬은 입력창에서 `@`로 인라인 참조합니다.
-- **컨텍스트 관리**: 세션 목표, 수동 압축, 컨텍스트 엔지니어링, 작업 노트, 증거 기반 결정 문서가 있습니다. v2.2.0 `main`에는 컴포저 옆에 컨텍스트 사용량 링을 보여 주는 기능도 추가됐습니다.
+- **컨텍스트 관리**: 세션 목표, 수동 압축, 컨텍스트 엔지니어링, 작업 노트, 증거 기반 결정 문서가 있습니다. v2.2.0 이후 `main`에는 컴포저 옆에 컨텍스트 사용량 링을 보여 주는 기능도 추가됐습니다.
 - **프로젝트**: 지침, 프로젝트 메모리(규칙 변경은 소유자 검토 큐), 문서 선반, 휴지통.
 - **워크스페이스**: 토큰 사용량 대시보드, 채팅 아카이브, 대화·메시지 검색, 사이드바 메뉴 정리.
 - **터미널 TUI**: `uv pip install 'deerflow-harness[tui]'` 후 `deerflow`를 실행하면 게이트웨이·프런트엔드·nginx·Docker 없이 `DeerFlowClient` 위에서 돕니다. `deerflow --print "summarize this repo"`(한 번 실행), `deerflow --json "hello"`(NDJSON StreamEvents), `--continue`·`--resume THREAD`도 됩니다.

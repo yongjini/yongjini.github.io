@@ -19,7 +19,7 @@ permalink: /go-database-sql-sqlite-todo-api-05/
 
 ## 3줄 핵심 요약
 
-- Go에는 DB 드라이버가 빠진 **`database/sql`** 인터페이스만 있고, `sql.Open("sqlite", dsn)`으로 쓰려면 드라이버를 빈 import로 등록해야 합니다. 이 글은 cgo 없이 빌드되는 `modernc.org/sqlite`를 씁니다.
+- Go에는 DB 드라이버가 빠진 **`database/sql`** 인터페이스만 있고, `sql.Open("sqlite", dsn)`으로 쓰려면 드라이버 패키지를 import해 등록해야 합니다. 이 글은 cgo 없이 빌드되는 `modernc.org/sqlite`를 씁니다.
 - 연결마다 적용할 설정은 DSN의 `_pragma=...`로 넘기고(`journal_mode(WAL)`, `busy_timeout(5000)`, `foreign_keys(1)`), 스키마 버전은 **`PRAGMA user_version`** 으로 관리해 이미 적용한 마이그레이션을 건너뜁니다.
 - `QueryRowContext(...).Scan(...)`로 `INSERT ... RETURNING` 결과를 받고, `sql.ErrNoRows`는 404, `RowsAffected() == 0`은 404, UNIQUE 제약은 409로 매핑합니다. 트랜잭션은 `BeginTx` → `defer tx.Rollback()` → `Commit` 패턴입니다.
 
@@ -66,7 +66,7 @@ require (
 )
 ```
 
-프로젝트는 저장소 로직을 `store` 패키지로 분리하고, HTTP 서버와 단계별 예제가그것을 가져다 씁니다.
+프로젝트는 저장소 로직을 `store` 패키지로 분리하고, HTTP 서버와 단계별 예제가 그것을 가져다 씁니다.
 
 ```text
 todo-api/

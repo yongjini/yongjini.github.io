@@ -84,6 +84,7 @@
 - [ByteByteGoHq/system-design-101 — 도식 400장·15개 카테고리로 복잡한 시스템을 설명하는 시스템 설계 면접·입문 시각 가이드 (★ 91,990 · CC BY-NC-ND 4.0)](https://blog.hoduri.com/bytebytego-system-design-101-visual-guides/): 오픈소스 추천 — 15개 카테고리·가이드 400편(README 목차 404줄)·다이어그램 490장·본문 76,307단어, data/guides front matter와 scripts/readme.ts 목차 자동 생성, bytebytego.com/guides 무료 열람과 유료 코스·뉴스레터 경계, CC BY-NC-ND 4.0(NOASSERTION) 라이선스 주의점과 활용법.
 - [donnemartin/system-design-primer — 시스템 설계 주제 15개·문제 풀이 14개·Anki 56장을 담은 교과서형 면접 가이드 (★ 382,082 · CC BY 4.0)](https://blog.hoduri.com/system-design-primer-interview-guide/): 오픈소스 추천 — README 1,839줄(주제 15·풀이 14·추가 질문 23·실세계 아키텍처 20·회사 아키텍처 23·엔지니어링 블로그 40), 4단계 답변 프레임과 백오브더엔벨로프, Anki 3덱 56장, Python 14모듈 1,062줄·노트북 6개, CC BY 4.0(NOASSERTION) 라이선스와 system-design-101(NC-ND)과의 차이·이슈 적체·한국어 번역 미병합 주의점.
 - [karanpratapsingh/system-design — 5개 챕터·56개 토픽·실전 설계 5편을 한 README에 담은 시스템 설계 코스 (★ 47,640 · CC BY-NC-ND 4.0)](https://blog.hoduri.com/karanpratapsingh-system-design-course/): 오픈소스 추천 — README 5,761줄·44,732단어, 챕터 5개·토픽 56개와 URL Shortener·WhatsApp·Twitter·Netflix·Uber 실전 설계 5편, Excalidraw 도식 85장(원본 43개), CC BY-NC-ND 4.0(NOASSERTION) 라이선스와 번역 불가 입장, 무료 웹·Leanpub 19.99달러 전자책 경계, system-design-101·primer와의 차이.
+- [yangshun/tech-interview-handbook — 이력서·알고리즘(Blind 75)·행동 면접·오퍼 협상까지 46개 가이드로 다루는 개발자 면접 전 과정 핸드북 (★ 144,194 · MIT)](https://blog.hoduri.com/tech-interview-handbook-guide/): 오픈소스 추천 — 8개 챕터 46개 가이드 5,657줄·52,958단어, 알고리즘 18토픽(46시간)·연습 링크 132개·Blind 75 50선·Grind 75 75문항, 행동 면접 질문 116개, 워크북 과제 135개, MIT 라이선스와 제휴 링크 62개·파트너 박스 주의점.
 
 ### 무료 학습
 

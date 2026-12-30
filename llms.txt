@@ -92,6 +92,7 @@
 - [fastrepl/anarlog — 봇 없이 회의 오디오를 기기에 받아 로컬 SQLite에 적는 Rust/GPUI AI 회의 노트패드 (★ 15,368 · MIT+엔터프라이즈 상용)](https://blog.hoduri.com/fastrepl-anarlog-local-ai-notepad/): 오픈소스 추천 — Granola 오픈소스 대체, 봇 없는 캡처, 온디바이스(Soniqo·Apple Speech·Whisper)·BYOK·클라우드 프라이버시 경계, 한국어 지원 경로, CLI·MCP, 2.0 GPUI 성능, MIT·상용 혼합 라이선스.
 - [lymvista/DeskDive — 25 MiB 미만 단일 Rust 바이너리로 데스크톱을 조종하는 컴퓨터 유즈 에이전트 (★ 7,123 · MIT/Apache-2.0 · v0.5.2)](https://blog.hoduri.com/lymvista-deskdive-rust-computer-use/): 오픈소스 추천 — OpenAI Skydive의 네이티브 Rust 대안, 단일 바이너리·6 ms 미만 캡처, 코딩 에이전트 6곳 stdio MCP(도구 6개·workflow_v1 12단계), 5역할 모델 라우팅·Ollama 로컬, 물리 입력 인수·로컬 Confirm·v0.5.2 ReviewPolicy·denied_apps·excluded_apps·자격 증명 핸드오프, Wayland·서명·감사 한계와 NVIDIA/NOCA 비교.
 - [usestrix/strix — 앱 취약점을 찾아 PoC로 증명하고 수정까지 돕는 자율 AI 침투 테스트 에이전트 (★ 83,312 · Apache-2.0 · v1.8.1)](https://blog.hoduri.com/usestrix-strix-ai-pentest/): 오픈소스 추천 — Kali Docker 샌드박스에서 정찰·공격·PoC 검증을 수행하는 멀티 에이전트 AI 침투 테스트 에이전트, Caido 프록시·Playwright·Nuclei·SQLMap 등 도구, 내부 스킬 78종·소비자 스킬 9종, LLM 100+ 제공자, GitHub Actions 연동과 허가·비용·마운트·텔레메트리 주의점.
+- [cloudflare/kitesurf — Chromium·컨테이너 없이 Workers 위에서 HTML·CSS·JS를 실행하는 실험적 브라우저 엔진 (★ 3,201 · Apache-2.0 · TypeScript/Rust)](https://blog.hoduri.com/cloudflare-kitesurf-workers-browser-engine/): 오픈소스 추천 — Cloudflare Workers(Dynamic Workers isolate)에서 도는 에이전트용 브라우저 엔진, CDP로 Puppeteer·Playwright·DevTools·chrome-devtools-mcp 연결, Engine·PageScript·PageRenderer·SandboxOutbound 구조, WPT 97.2%·벤치마크, Browser Run·로컬·Docker·터미널 CLI·MCP 사용법, Workers Paid·샌드박스·인증 주의점.
 
 ### 무료 학습
 

@@ -6,3 +6,7 @@
 <!-- Google AdSense -->
 <meta name="google-adsense-account" content="ca-pub-8089700560886105">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8089700560886105" crossorigin="anonymous"></script>
+{% comment %} 개별 태그 페이지(/tags/:name/)는 noindex, follow — 크롤링이 본문 글에 집중되도록. /tags/ 목록 탭은 제외 {% endcomment %}
+{% if page.url contains '/tags/' and page.url != '/tags/' %}
+<meta name="robots" content="noindex, follow">
+{% endif %}

@@ -108,6 +108,9 @@
 
 ### 최신 데일리 브리핑
 
+- [AI 뉴스 2026년 12월 31일](https://blog.hoduri.com/ai-news-20261231/): 스페이스X 클로드로 그록 학습 보도, 클로드 오퍼스 5.6 30일 보관 의무화, 화웨이 칩 2,850억 모델, Qwen-Image-3.5, 정부 AI 에이전트 지침.
+- [IT 뉴스 2026년 12월 31일](https://blog.hoduri.com/it-news-20261231/): 오라클·브로드컴 157억 달러 대출, SK하이닉스 ASML DUV 9.3조 계약, 구글 TPU 추격, 정부 GPU 3.3만장 배분, 네이버파이낸셜·두나무 결합 불허.
+- [보안 동향 2026년 12월 31일](https://blog.hoduri.com/security-news-20261231/): CISA KEV 8건(Trellix·vCenter·PaperCut), KISA PgBouncer 긴급 패치, 가짜 AI 악성코드 3배, 메타인크립터 유출, PgBouncer 1.26.2 패치 가이드.
 - [AI 뉴스 2026년 12월 30일](https://blog.hoduri.com/ai-news-20261230/): 구글 제미나이 4 코드 유출과 FBI 수사, 전직 연구원 7명 안전성 진술서, 코덱스 클라우드 아이폰 미리보기, 그록 4.8 비공개 베타.
 - [IT 뉴스 2026년 12월 30일](https://blog.hoduri.com/it-news-20261230/): 삼성 HBM4E 12단 첫 출하·SK하이닉스 8단 조기 양산, 오픈AI 4분기 목표 미달·135억 달러 현금 소진, CXMT 블랙리스트 제외, 카카오 AI '하츠' 베타.
 - [보안 동향 2026년 12월 30일](https://blog.hoduri.com/security-news-20261230/): 식품업계 공급망 해킹·고객 전화번호 유출, MS IIS '네메시스' 웹셸 확산, CISA KEV 4건, Webmin·MongoDB Ops Manager 패치 가이드.

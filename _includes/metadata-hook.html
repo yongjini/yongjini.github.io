@@ -10,3 +10,16 @@
 {% if page.url contains '/tags/' and page.url != '/tags/' %}
 <meta name="robots" content="noindex, follow">
 {% endif %}
+<!-- 기존 방문자 브라우저에 남은 서비스 워커·캐시 강제 해제 -->
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.getRegistrations().then(function (regs) {
+    regs.forEach(function (reg) { reg.unregister(); });
+  });
+  if ('caches' in window) {
+    caches.keys().then(function (keys) {
+      keys.forEach(function (key) { caches.delete(key); });
+    });
+  }
+}
+</script>

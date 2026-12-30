@@ -91,6 +91,7 @@
 - [alibaba/open-code-review — 결정론 파이프라인과 LLM 에이전트를 합친 하이브리드 AI 코드 리뷰 CLI (★ 62,347 · Apache-2.0 · v1.15.6)](https://blog.hoduri.com/alibaba-open-code-review/): 오픈소스 추천 — 알리바바 내부 도구에서 나온 결정론 파이프라인(파일 선택·규칙 매칭·병렬 그룹)과 LLM 에이전트(도구 6종·최대 3라운드) 하이브리드, 내장 규칙 문서 71개(Java·Go·Python·TS·SQL·GitHub Actions), 모델 제공자 31개·OpenAI/Anthropic 호환, GitHub Actions·GitLab CI 연동과 위임(delegation) 모드, AACR-Bench(F1 33.82%·정밀도 24.59%·리뷰당 2.5M 토큰), 코드 외부 전송·오탐·자동 업데이트 주의점.
 - [fastrepl/anarlog — 봇 없이 회의 오디오를 기기에 받아 로컬 SQLite에 적는 Rust/GPUI AI 회의 노트패드 (★ 15,368 · MIT+엔터프라이즈 상용)](https://blog.hoduri.com/fastrepl-anarlog-local-ai-notepad/): 오픈소스 추천 — Granola 오픈소스 대체, 봇 없는 캡처, 온디바이스(Soniqo·Apple Speech·Whisper)·BYOK·클라우드 프라이버시 경계, 한국어 지원 경로, CLI·MCP, 2.0 GPUI 성능, MIT·상용 혼합 라이선스.
 - [lymvista/DeskDive — 25 MiB 미만 단일 Rust 바이너리로 데스크톱을 조종하는 컴퓨터 유즈 에이전트 (★ 7,123 · MIT/Apache-2.0 · v0.5.2)](https://blog.hoduri.com/lymvista-deskdive-rust-computer-use/): 오픈소스 추천 — OpenAI Skydive의 네이티브 Rust 대안, 단일 바이너리·6 ms 미만 캡처, 코딩 에이전트 6곳 stdio MCP(도구 6개·workflow_v1 12단계), 5역할 모델 라우팅·Ollama 로컬, 물리 입력 인수·로컬 Confirm·v0.5.2 ReviewPolicy·denied_apps·excluded_apps·자격 증명 핸드오프, Wayland·서명·감사 한계와 NVIDIA/NOCA 비교.
+- [usestrix/strix — 앱 취약점을 찾아 PoC로 증명하고 수정까지 돕는 자율 AI 침투 테스트 에이전트 (★ 83,312 · Apache-2.0 · v1.8.1)](https://blog.hoduri.com/usestrix-strix-ai-pentest/): 오픈소스 추천 — Kali Docker 샌드박스에서 정찰·공격·PoC 검증을 수행하는 멀티 에이전트 AI 침투 테스트 에이전트, Caido 프록시·Playwright·Nuclei·SQLMap 등 도구, 내부 스킬 78종·소비자 스킬 9종, LLM 100+ 제공자, GitHub Actions 연동과 허가·비용·마운트·텔레메트리 주의점.
 
 ### 무료 학습
 

@@ -49,6 +49,7 @@
 
 ### GitHub 트렌딩
 
+- [GitHub 트렌딩 2027년 1월 1주차 주간 인기 프로젝트 TOP 10](https://blog.hoduri.com/github-trending-weekly-20270101/): 2027-01-01 기준 GitHub Trending Weekly TOP 10 — 뉴스 레이더 Horizon, 2D 게임 아트 agent-sprite-forge, 웹 역설계 reverse-api-engineer, 문서 파싱 MinerU, Agent-Reach, 레드팀 Decepticon, ui-ux-pro-max-skill, ai-pose-gallery-zh, linkedin-skills, GPU 렌더 엔진 raea.
 - [GitHub 트렌딩 2026년 12월 4주차 주간 인기 프로젝트 TOP 10](https://blog.hoduri.com/github-trending-weekly-20261225/): 2026-12-25 기준 GitHub Trending Weekly TOP 10과 프로젝트별 상세 설명.
 
 ### 오픈소스 추천

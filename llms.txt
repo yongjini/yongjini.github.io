@@ -115,6 +115,9 @@
 
 ### 최신 데일리 브리핑
 
+- [AI 뉴스 2027년 1월 1일](https://blog.hoduri.com/ai-news-20270101/): 구글 제미나이 4 코드 유출 FBI 수사·앤트로픽 차단, 2.66조 오픈웨이트 River-1-Base, Qwen-Audio-4, 네이버·카카오 AI 에이전트, 캘리포니아 AI 표시법 시행.
+- [IT 뉴스 2027년 1월 1일](https://blog.hoduri.com/it-news-20270101/): 삼성·SK하이닉스 중국 공장 장비 허가 연말 만료, 엔비디아 삼성전기 9조 투자, 애플 2027 로드맵, 스냅챗 5억 달러 합의, 공정위 약관 시정.
+- [보안 동향 2027년 1월 1일](https://blog.hoduri.com/security-news-20270101/): CISA KEV HaloPSA 추가, KISA mod_perl·glibc·리눅스 커널 긴급 패치, 금감원 연말 경계령, NetScaler 세션 탈취, 연세대 재해킹, mod_perl 2.0.15·glibc 2.45 패치 가이드.
 - [AI 뉴스 2026년 12월 31일](https://blog.hoduri.com/ai-news-20261231/): 스페이스X 클로드로 그록 학습 보도, 클로드 오퍼스 5.6 30일 보관 의무화, 화웨이 칩 2,850억 모델, Qwen-Image-3.5, 정부 AI 에이전트 지침.
 - [IT 뉴스 2026년 12월 31일](https://blog.hoduri.com/it-news-20261231/): 오라클·브로드컴 157억 달러 대출, SK하이닉스 ASML DUV 9.3조 계약, 구글 TPU 추격, 정부 GPU 3.3만장 배분, 네이버파이낸셜·두나무 결합 불허.
 - [보안 동향 2026년 12월 31일](https://blog.hoduri.com/security-news-20261231/): CISA KEV 8건(Trellix·vCenter·PaperCut), KISA PgBouncer 긴급 패치, 가짜 AI 악성코드 3배, 메타인크립터 유출, PgBouncer 1.26.2 패치 가이드.

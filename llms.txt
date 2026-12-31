@@ -30,6 +30,7 @@
 
 - [웹서버·무료 WAS EOS 및 최신 보안 패치·업그레이드 총정리 (2026년 12월)](https://blog.hoduri.com/web-was-eos-patch-guide-2026/): Apache httpd, Nginx, Tomcat, Jetty, WildFly, Open Liberty, Payara의 EOS 현황과 CVE·패치 명령·롤백 절차, Java4Shell(CVE-2026-114938) JDK 대응.
 - [Dynamic Immunity vs open-appsec vs Presidio — AI·웹·개인정보 방어 오픈소스 3종 비교 가이드](https://blog.hoduri.com/security-3tools-comparison-2026-12-29/): 런타임 방어(Dynamic Immunity)·웹·API WAF(open-appsec)·개인정보 비식별화(Presidio)의 방어 계층, 라이선스, 성숙도, 한국어 지원, 상황별 선택 기준과 다층 방어 조합·도입 체크리스트.
+- [KISA 2026년 하반기 침해사고 원인분석·대응조치 동향보고서 — 공격 흐름과 우선순위별 대비책](https://blog.hoduri.com/kisa-2026-h2-incident-analysis-defense-guide/): MS-SQL xp_cmdshell·Synology NAS C3RB3R 랜섬웨어와 SQL 덤프 노출·SQL Injection·API 인증·권한 검증 미흡 정보유출의 타임라인, IOC, 차단 지점, P0~P2 체크리스트.
 
 ### Rust · Go 실전 연재
 

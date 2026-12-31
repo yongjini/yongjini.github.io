@@ -625,6 +625,7 @@ async fn send(app: &Router, req: Request<Body>) -> (StatusCode, axum::http::Head
 
 테스트 5개는 헬스체크, 인증, 요청 ID, 생성·검증, 수정·삭제·404를 다룹니다.
 
+{% raw %}
 ```rust
 #[tokio::test]
 async fn create_list_and_validation() {
@@ -697,6 +698,7 @@ async fn create_list_and_validation() {
     assert_eq!(list.as_array().unwrap().len(), 1);
 }
 ```
+{% endraw %}
 
 ```bash
 cargo test

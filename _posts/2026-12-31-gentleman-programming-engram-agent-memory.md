@@ -89,7 +89,7 @@ Engram의 메모리 단위는 **관측(observation)** 입니다. 에이전트가
 - **topic_key**(선택): `architecture/auth-model` 처럼 **주제 식별자**를 주면 같은 주제의 기존 관측을 새 행으로 쌓지 않고 **제자리에서 갱신(upsert)** 합니다(`revision_count` 증가)
 - **capture_prompt**(선택): 이 저장과 함께 현재 사용자 프롬프트를 별도 테이블에 남길지(기본 `true`)
 
-여기에 세션(`sessions`)과 **세션 요약**(`mem_session_summary`: Goal · Instructions · Discoveries · Accomplished · Next Steps · Relevant Files), **사용자 프롬프트**(`user_prompts`, FTS5 인덱스)가 함께 저장됩니다. README는 프롬프트 저장 이유를 **"Gives future sessions the 'why' behind the 'what'"** — "무엇" 뒤의 "왜"를 남기기 위해서라고 설명합니다.
+여기에 세션(`sessions`)과 **세션 요약**(`mem_session_summary`: Goal · Instructions · Discoveries · Accomplished · Next Steps · Relevant Files), **사용자 프롬프트**(`user_prompts`, FTS5 인덱스)가 함께 저장됩니다. README는 프롬프트 저장 이유를 **Gives future sessions the 'why' behind the 'what'** — "무엇" 뒤의 "왜"를 남기기 위해서라고 설명합니다.
 
 반대로 Engram이 **일부러 하지 않는 것**이 있습니다. 툴 호출을 모두 긁는 자동 캡처입니다. DOCS.md의 표현은 이렇습니다. **"Engram does not record a firehose of raw tool calls."** 원시 툴 호출(`edit: {file: ...}` 같은 것)은 검색을 오염시키니, 에이전트가 자기 LLM으로 정리한 요약만 저장한다는 설계입니다. 그래서 **메모리 품질은 에이전트가 `mem_save`를 얼마나 잘 부르는지에 달려 있습니다.**
 
@@ -200,8 +200,9 @@ Engram은 **프로젝트별로 메모리를 분리**합니다. 프로젝트 결�
 | Gemini CLI | `engram setup gemini-cli` | Kilo Code | `engram setup kilocode` |
 | Codex | `engram setup codex` | Kimi Code | `engram setup kimi` |
 | Antigravity CLI | `engram setup antigravity-cli` | CommandCode | `engram setup commandcode` |
-| Windsurf | `engram setup windsurf` | 그 밖의 MCP 에이전트 | 수동 MCP 등록(`engram mcp`) |
-| Qwen Code | `engram setup qwen` | | |
+| Windsurf | `engram setup windsurf` | Qwen Code | `engram setup qwen` |
+
+그 밖의 MCP 호환 에이전트는 `engram mcp`(stdio)를 수동으로 등록합니다.
 
 - **Claude Code**는 플러그인 경로가 따로 있습니다. `claude plugin marketplace add Gentleman-Programming/engram` → `claude plugin install engram`으로 플러그인 자산(세션 훅·압축 복구·Memory Protocol 스킬)을 받고, `engram setup claude-code`가 MCP 등록(`engram mcp --tools=agent`)과 플러그인 갱신을 맡습니다. 훅에 `jq`와 `curl`이 필요하고, 이미 설치된 플러그인은 **user 스코프 사본만 갱신**합니다. plug-in 없이 bare MCP만 쓸 때는 컨텍스트 압축(compaction) 뒤에 Engram을 다시 떠올리게 하는 문장을 `CLAUDE.md`에 넣기를 권합니다.
 - **Pi**는 `gentle-engram`이라는 동반 패키지가 따로 릴리스됩니다(최신 `pi-v0.10.0`, 2026-12-23 07:17 KST). npm 패키지 `gentle-engram`으로 배포되고, Go MCP 서버 대신 HTTP 런타임을 쓰는 네이티브 통합입니다.

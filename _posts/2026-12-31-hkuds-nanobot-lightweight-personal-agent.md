@@ -447,7 +447,7 @@ GitHub Security Advisories에 공개된 권고는 **8건**이고, 심각도는 *
 **고르는 기준을 한 줄로 줄이면** 이렇습니다.
 
 - "매일 쓰는 메신저에 붙여 두고 **알림·정리·예약 작업을 대신하게** 하고 싶다" → **nanobot**.
-- "내 문서에 대해 **사람이 묻고 답하는 검색 앱**"이 목표다 → [AnythingLLM](/anything-llm-local-ai-rag-agent/).
+- 내 문서에 대해 사람이 묻고 답하는 **검색 앱**이 목표다 → [AnythingLLM](/anything-llm-local-ai-rag-agent/).
 - "**조사·코딩·보고서**처럼 오래 걸리는 일을 통째로 맡기고 싶다" → [deer-flow](/bytedance-deer-flow-superagent-harness/).
 - "이미 쓰는 **Claude Code·Codex 세션**을 폰에서 관리하고 싶다" → [Alma](/alma-ai-agent-harness-herdr-gui/).
 

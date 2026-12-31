@@ -2,7 +2,7 @@
 layout: post
 title: "[오픈소스 추천] HKUDS/nanobot — 메신저 18종·WebUI·TUI·MCP·예약 작업을 파이썬 게이트웨이 하나에 담은 경량 개인 AI 에이전트 (Memory Dream · ★ 51,131 · MIT · v0.5.1)"
 description: "무거운 데스크톱 런타임 없이 파이썬 게이트웨이 하나로 도는 개인 AI 에이전트 nanobot. WebUI·TUI·메신저 채널 18종·MCP 프리셋 133개·Dream 메모리·자동화, 설치법과 보안 주의점까지 정리합니다."
-date: 2026-12-31 19:15:00 +0900
+date: 2026-12-31 19:12:00 +0900
 categories: ["오픈소스 추천"]
 tags: ["오픈소스추천", "nanobot", "AI에이전트", "개인AI비서", "MCP", "자체호스팅"]
 image:

@@ -157,7 +157,7 @@ Python·JavaScript의 로컬 풀은 **모든 세션을 `monty` 작업자 서브�
 
 - **내 콜백**: 호스트 함수, `ClassInstance`/`ClassType`으로 노출한 메서드, `os` 콜백, `CallbackFile`은 모두 **호스트 프로세스 권한**으로 돕니다. 문서는 "Monty는 넘겨준 것 외에는 닿지 못한다는 것만 보장한다. 넘겨준 것이 안전하다는 것은 보장하지 않는다"고 못 박습니다. `MemoryFile` 기반 `OSAccess`는 완전히 샌드박스지만 `CallbackFile`은 내 콜백만큼만 안전합니다.
 - **인프로세스 실행**: Rust `monty` 크레이트는 호출한 프로세스 안에서 인터프리터를 돌립니다. 언어 수준 샌드박스는 유지되지만 크래시 격리는 없습니다. Python·JavaScript API는 인프로세스 실행 모드를 아예 제공하지 않습니다. `monty` CLI도 abort·OOM·타임아웃에 대한 보장이 없습니다.
-- **원격 작업자**: `AsyncMontyRemote`·`MontyRemote`·`PoolConfig::remote`는 gRPC로 원격 작업자에 닿습니다. 문서는 "**원격 피어가 Monty 샌드박스일 필요조차 없다. 샌드박스 없는 진짜 CPython일 수 있다**"며 이 문서의 보장은 그 경계를 넘어가지 않는다고 적습니다.
+- **원격 작업자**: `AsyncMontyRemote`·`MontyRemote`·`PoolConfig::remote`는 gRPC로 원격 작업자에 닿습니다. 문서는 **"원격 피어가 Monty 샌드박스일 필요조차 없다. 샌드박스 없는 진짜 CPython일 수 있다"**며 이 문서의 보장은 그 경계를 넘어가지 않는다고 적습니다.
 - **작업자 바이너리를 고정하라**: 작업자 바이너리는 명시 경로 → `MONTY_BIN` → 번들된 플랫폼 패키지 → `PATH` 순으로 찾습니다. 신뢰할 수 없는 코드를 돌린다면 `PATH`에 맡기지 말고 `binary_path`로 명시하라고 안내합니다.
 - **스냅샷은 인증되지 않습니다**: 스냅샷은 **신뢰하는 호환 생산자가 만든, 변조되지 않은 결과물**이어야 합니다. Monty는 스냅샷을 인증하지 않으며, 잘못된 스냅샷은 잘못된 결과·패닉·프로세스 종료·무한 실행까지 갈 수 있습니다. "같이 넘어온 체크섬은 인증이 아니다"라고 적습니다. 신뢰할 수 있는 저장소에 두거나 MAC·서명을 먼저 검증해야 합니다.
 - **가장 보안에 민감한 두 곳**: `crates/monty/src/heap/`(힙 아레나·프리리스트·참조 카운팅)와 `crates/monty-fs/src/mount_table.rs`(마운트 경계)입니다. 저장소에는 이 둘을 검토하기 위한 `review-security` 스킬이 `.agents/skills/` 아래 따로 있습니다.
@@ -312,7 +312,7 @@ with Monty() as pool:
             session.feed_run("open('/data/notes.txt').read()", mount=mount)
 ```
 
-모드로 `read-only`·`read-write`·`overlay`(메모리 오버레이)를 고릅니다. CLI `--mount`는 `/host/path::/virtual/path::ro` 형식이고, 문서는 "**`rw`에서는 샌드박스가 쓴 파일이 호스트에 남아 나중에 당신의 도구가 실행할 수도 있다. `overlay`를 권한다**"고 경고합니다.
+모드로 `read-only`·`read-write`·`overlay`(메모리 오버레이)를 고릅니다. CLI `--mount`는 `/host/path::/virtual/path::ro` 형식이고, 문서는 **"`rw`에서는 샌드박스가 쓴 파일이 호스트에 남아 나중에 당신의 도구가 실행할 수도 있다. `overlay`를 권한다"**고 경고합니다.
 
 ### 타입 검사 켜기
 

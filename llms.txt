@@ -123,6 +123,9 @@
 
 ### 최신 데일리 브리핑
 
+- [AI 뉴스 2027년 1월 2일](https://blog.hoduri.com/ai-news-20270102/): Grok 5 베타 공개(1.8조 루프드 트랜스포머·AA 60), 앤트로픽 Sift 데이터 전송·엄버 핀치 집단소송, 오픈AI Codex diff 버그, 뉴욕 RAISE법 발효, 1월 API 개편, 정부 프론티어AI 착수.
+- [IT 뉴스 2027년 1월 2일](https://blog.hoduri.com/it-news-20270102/): Xcel 4.4GW·80억 달러 전력계약, FCC 스타클라우드 궤도 데이터센터 8.8만기 승인, 한국 수출 1조 달러 돌파, AI 칩 점유율(엔비디아 63%·구글 25%), CES 2027 프리뷰.
+- [보안 동향 2027년 1월 2일](https://blog.hoduri.com/security-news-20270102/): iOS 27 익스플로잇 키트 d0wnp0ur, 서울대·식품업계·공공 연쇄 유출, PQC 전환 가속(P-256·Ed25519 퇴출), 유럽 은행 서비스 중단, 연초 CISA KEV 마감과 공개 SW 패치 가이드.
 - [AI 뉴스 2027년 1월 1일](https://blog.hoduri.com/ai-news-20270101/): 구글 제미나이 4 코드 유출 FBI 수사·앤트로픽 차단, 2.66조 오픈웨이트 River-1-Base, Qwen-Audio-4, 네이버·카카오 AI 에이전트, 캘리포니아 AI 표시법 시행.
 - [IT 뉴스 2027년 1월 1일](https://blog.hoduri.com/it-news-20270101/): 삼성·SK하이닉스 중국 공장 장비 허가 연말 만료, 엔비디아 삼성전기 9조 투자, 애플 2027 로드맵, 스냅챗 5억 달러 합의, 공정위 약관 시정.
 - [보안 동향 2027년 1월 1일](https://blog.hoduri.com/security-news-20270101/): CISA KEV HaloPSA 추가, KISA mod_perl·glibc·리눅스 커널 긴급 패치, 금감원 연말 경계령, NetScaler 세션 탈취, 연세대 재해킹, mod_perl 2.0.15·glibc 2.45 패치 가이드.

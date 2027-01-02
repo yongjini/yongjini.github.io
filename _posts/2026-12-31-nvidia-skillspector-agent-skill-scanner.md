@@ -4,7 +4,7 @@ title: "[오픈소스 추천] NVIDIA/SkillSpector — 설치 전 AI 에이전트
 description: "설치 전에 AI 에이전트 스킬을 검사하는 NVIDIA SkillSpector. 71개 패턴·17개 범주, 정적 분석과 LLM 의미 분석 2단계, 위험 점수 0~100, MCP·CI 게이트, 데이터 전송·오탐 주의점까지 정리합니다."
 date: 2026-12-31 12:42:00 +0900
 categories: ["오픈소스 추천"]
-tags: ["오픈소스추천", "SkillSpector", "AI보안", "에이전트스킬", "프롬프트인젝션", "MCP"]
+tags: ["오픈소스추천", "SkillSpector", "AI보안", "AgentSkills", "프롬프트인젝션", "MCP"]
 image:
   path: /images/skillspector-2026-12-31.png
   alt: "NVIDIA/SkillSpector 대표 이미지 — 크림색 배경의 파스텔 톤 아이소메트릭 일러스트. 둥근 플랫폼 위에서 흰색·라보엔더 로봇이 돋보기로 펼쳐진 문서 묶음을 들여다보고 있고, 돋보기 안에는 빨간 경고 삼각형·방패·벌레·갈고리 아이콘이 비칩니다. 옆에는 민트색 반투명 스캔 아치 게이트와 체크 표시가 든 방패, 점선으로 이어진 문서 카드, 퍼즐 조각·플러그 아이콘이 놓여 있습니다(텍스트·로고 없음)"

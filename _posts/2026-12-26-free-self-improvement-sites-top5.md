@@ -5,7 +5,7 @@ description: "EBS 비즈니스 리뷰·SNUON·온국민평생배움터(구 늘�
 date: 2026-12-26 23:10:00 +0900
 future: false
 categories: ["무료 학습"]
-tags: ["무료강의", "자기계발", "평생학습", "SNUON", "네이버비즈니스스쿨", "GSEEK"]
+tags: ["무료학습", "자기계발", "평생학습", "SNUON", "네이버비즈니스스쿨", "GSEEK"]
 image:
   path: /images/free-learning-top5-2026-12-26.png
   alt: "무료 자기계발 사이트 Top 5 대표 이미지 — 책과 노트북이 놓인 책상"

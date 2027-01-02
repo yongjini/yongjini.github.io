@@ -4,7 +4,7 @@ title: "[오픈소스 추천] Agent Sprite Forge — 프롬프트 한 줄로 픽
 description: "프롬프트 한 줄로 픽셀 캐릭터·공격 모션·회전 물체·맵·브라우저에서 플레이하는 HTML 게임까지 만드는 2D 게임 아트 에이전트 스킬. AI 4종 조합 비교(Codex·Grok·Claude Code), 설치법, 한계와 주의점까지 정리합니다."
 date: 2026-12-28 06:24:00 +0900
 categories: ["오픈소스 추천"]
-tags: ["오픈소스추천", "AgentSpriteForge", "게임개발", "픽셀아트", "ClaudeCode", "에이전트스킬"]
+tags: ["오픈소스추천", "AgentSpriteForge", "게임개발", "픽셀아트", "ClaudeCode", "AgentSkills"]
 image:
   path: /images/agent-sprite-forge-banner.png
   alt: "Agent Sprite Forge 대표 배너 — 모루 위에서 픽셀 스프라이트를 망치로 두드리는 대장장이 로봇과 'agent-sprite-forge / Agent Skills for turning prompts into 2D GIFs & sprite sheets' 문구"

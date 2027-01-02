@@ -4,7 +4,7 @@ title: "[오픈소스 추천] Presidio — 텍스트·이미지·정형 데이�
 description: "텍스트·이미지·정형 데이터에서 개인정보(PII)를 탐지·마스킹·비식별화하는 오픈소스 프레임워크. Analyzer·Anonymizer·Image Redactor·Structured 모듈, Python·Docker 사용법, 한국어 인식기 한계와 보안 주의점."
 date: 2026-12-27 22:49:00 +0900
 categories: ["오픈소스 추천"]
-tags: ["오픈소스추천", "Presidio", "개인정보보호", "PII", "비식별화", "AI보안"]
+tags: ["오픈소스추천", "Presidio", "개인정보보호", "비식별화", "AI보안"]
 image:
   path: /images/presidio-og.png
   alt: "data-privacy-stack/presidio GitHub 저장소 카드 — 'An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data' 설명과 Contributors 236, Issues 156, Discussions 156, Stars 13k, Forks 2k 지표"

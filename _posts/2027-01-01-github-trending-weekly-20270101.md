@@ -5,7 +5,7 @@ description: "[GitHub 트렌딩] 2027년 1월 1주차 GitHub Trending Weekly TOP
 date: 2027-01-01 07:55:00 +0900
 future: false
 categories: ["GitHub 트렌딩"]
-tags: ["GitHub", "오픈소스", "트렌딩", "AI 에이전트", "보안", "Rust"]
+tags: ["GitHub", "오픈소스", "트렌딩", "AI에이전트", "보안", "Rust"]
 image:
   path: /images/github-trending-2027-01-01.png
 ---

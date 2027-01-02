@@ -4,7 +4,7 @@ title: "[오픈소스 추천] Homedroid — 안 쓰는 안드로이드 폰을 �
 description: "구형 안드로이드 폰을 루팅·Termux 없이 Jellyfin·Immich·NAS·로컬 AI 홈 서버로 바꿔 주는 오픈소스 Homedroid 2.1.0의 기능, 설치법, 보안 주의점과 실무 인사이트를 정리했습니다."
 date: 2026-12-26 08:45:00 +0900
 categories: ["오픈소스 추천"]
-tags: ["GitHub", "오픈소스", "홈서버", "안드로이드", "셀프호스팅", "Tailscale"]
+tags: ["GitHub", "오픈소스", "홈서버", "Android", "셀프호스팅", "Tailscale"]
 image:
   path: /images/homedroid-dashboard.png
   alt: "Homedroid 웹 대시보드 실제 화면 (Forest 다크 테마)"

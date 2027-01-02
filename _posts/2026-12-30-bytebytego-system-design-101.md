@@ -4,7 +4,7 @@ title: "[오픈소스 추천] ByteByteGoHq/system-design-101 — 도식 400장·
 description: "도식 400장으로 복잡한 시스템을 설명하는 ByteByteGo의 시각 가이드 저장소. 15개 카테고리 구성, 무료로 읽는 곳, CC BY-NC-ND 4.0 라이선스 주의점과 활용법을 정리합니다."
 date: 2026-12-30 06:22:00 +0900
 categories: ["오픈소스 추천"]
-tags: ["오픈소스추천", "ByteByteGo", "시스템설계", "SystemDesign", "면접준비", "다이어그램"]
+tags: ["오픈소스추천", "ByteByteGo", "시스템설계", "면접준비", "다이어그램"]
 image:
   path: /images/system-design-101-og.png
   alt: "ByteByteGoHq/system-design-101 저장소 배너 — Byte-sized System Design Concepts 제목 아래 시스템 설계 다이어그램 카드들이 가로로 늘어선 이미지, 오른쪽 아래 ByteByteGo 로고"

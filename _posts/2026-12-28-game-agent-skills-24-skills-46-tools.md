@@ -4,7 +4,7 @@ title: "[오픈소스 추천] johunsang/game-agent-skills — 게임 개발 AI �
 description: "게임 개발용 AI 에이전트 스킬 24종(기획·아트·전투·성능·라이선스·출시)과 라이선스 신호등으로 추린 오픈소스 도구 46종을 한·영으로 담은 MIT 저장소. 설치법, 기존 스킬 저장소와의 차이, 주의점을 정리합니다."
 date: 2026-12-28 10:07:00 +0900
 categories: ["오픈소스 추천"]
-tags: ["오픈소스추천", "GameAgentSkills", "게임개발", "ClaudeCode", "에이전트스킬", "MIT라이선스"]
+tags: ["오픈소스추천", "GameAgentSkills", "게임개발", "ClaudeCode", "AgentSkills", "MIT라이선스"]
 image:
   path: /images/game-agent-skills-og.png
   alt: "johunsang/game-agent-skills GitHub OpenGraph 카드 — 24 built-in MIT AI Agent Skills + 46 curated open-source tools for game development (EN/KO) — Claude Code, Antigravity, Cursor,… 설명과 Contributor 1 · Issues 0 · Stars 6 · Forks 0, 강아지 아바타"

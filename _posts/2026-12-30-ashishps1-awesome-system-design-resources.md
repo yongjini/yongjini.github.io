@@ -4,7 +4,7 @@ title: "[오픈소스 추천] ashishps1/awesome-system-design-resources — 개�
 description: "시스템 설계 개념 링크 68개·면접 문제 45개·구현 코드 22파일(Java·Python 833줄)을 한 README에 모은 무료 큐레이션 허브. GPL-3.0 라이선스와 AlgoMaster 유료 강좌 경계, 시스템 설계·면접 5부작 비교를 정리합니다."
 date: 2026-12-30 07:40:00 +0900
 categories: ["오픈소스 추천"]
-tags: ["오픈소스추천", "SystemDesign", "시스템설계", "면접준비", "Java", "구현코드"]
+tags: ["오픈소스추천", "시스템설계", "면접준비", "Java", "구현코드"]
 image:
   path: /images/awesome-system-design-resources-2026-12-30.png
   alt: "ashishps1/awesome-system-design-resources 대표 이미지 — 별 모양 북마크와 책장·링크 카드 더미가 놓인 중앙 허브 플랫폼에서 데이터베이스·캐시(번개)·CDN 지구본·서버 랙·로드밸런서·아키텍처 흐름도 타일로 점선 화살표가 뻗어 나가고, 옆에 코드 편집기 창 두 개가 놓인 시스템 설계 큐레이션 허브 개념 일러스트(텍스트 없음)"

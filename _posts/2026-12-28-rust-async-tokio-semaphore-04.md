@@ -4,7 +4,7 @@ title: "[Rust 실전 #4] tokio async/await·JoinSet·Semaphore로 동시 요청 
 description: "[Rust 실전 #4] tokio의 async/await로 비동기를 시작해 JoinSet으로 태스크를 모으고, Semaphore로 동시 요청을 제한하며, timeout·CancellationToken·SIGTERM으로 우아한 종료까지 구현합니다."
 date: 2026-12-28 08:15:00 +0900
 categories: ["Rust"]
-tags: ["Rust", "tokio", "async", "Semaphore", "비동기", "동시성"]
+tags: ["Rust", "tokio", "비동기", "Semaphore", "동시성"]
 image:
   path: /images/rust-ep04.png
   alt: "Rust tokio 비동기 흐름과 Semaphore 동시 요청 제한을 표현한 오렌지빛 추상 3D 이미지"

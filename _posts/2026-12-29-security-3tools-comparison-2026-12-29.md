@@ -4,7 +4,7 @@ title: "[비교 가이드] Dynamic Immunity vs open-appsec vs Presidio — AI·�
 description: "웹·API 입구는 open-appsec, AI 에이전트·서버 런타임은 Dynamic Immunity, LLM 입출력 개인정보 마스킹은 Presidio. 방어 계층·라이선스·성숙도·한국어 지원을 비교하고 상황별 선택 기준과 다층 방어 조합, 도입 체크리스트를 정리했습니다."
 date: 2026-12-29 09:20:00 +0900
 categories: ["보안 동향"]
-tags: ["보안", "오픈소스", "WAF", "PII", "런타임방어", "비교가이드"]
+tags: ["보안", "오픈소스", "WAF", "개인정보보호", "런타임방어", "비교가이드"]
 image:
   path: /images/security-3tools-comparison-2026-12-29.png
   alt: "어두운 네이비 배경에 시안·에메랄드 빛으로 겹겹이 둘러싼 세 겹의 방패 레이어 — 바깥 네트워크 입구 방패, 가운데 서버 런타임 방패, 안쪽 개인정보 보호 핵을 상징하는 추상 일러스트"

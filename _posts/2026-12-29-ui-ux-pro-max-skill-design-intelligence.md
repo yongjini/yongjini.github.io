@@ -4,7 +4,7 @@ title: "[오픈소스 추천] nextlevelbuilder/ui-ux-pro-max-skill — 스타일
 description: "AI 코딩 에이전트에 UI/UX 디자인 인텔리전스를 심는 로컬 CSV 스킬. 스타일 80·팔레트 194·폰트 74·UX 가이드 141·스택 23종 검색 구조와 설치법, v2.15.0과 main의 차이, 보안 주의점을 정리합니다."
 date: 2026-12-29 21:16:00 +0900
 categories: ["오픈소스 추천"]
-tags: ["오픈소스추천", "UIUXProMax", "디자인시스템", "ClaudeCode", "AI스킬", "프론트엔드"]
+tags: ["오픈소스추천", "UIUXProMax", "디자인시스템", "ClaudeCode", "AgentSkills", "프론트엔드"]
 image:
   path: /images/ui-ux-pro-max-og.png
   alt: "nextlevelbuilder/ui-ux-pro-max-skill GitHub OpenGraph 카드 — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. — Contributors 170 · Issues 70 · Stars 175k · Forks 18k"

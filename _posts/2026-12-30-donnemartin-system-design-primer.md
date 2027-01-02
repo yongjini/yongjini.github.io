@@ -4,7 +4,7 @@ title: "[오픈소스 추천] donnemartin/system-design-primer — 시스템 설
 description: "대규모 시스템 설계와 면접 준비를 위한 교과서형 저장소. 시스템 설계 주제 15개, 문제 풀이 14개, Python 예제 1,062줄, Anki 56장을 실측 수와 함께 정리하고 CC BY 4.0 라이선스와 system-design-101과의 차이를 비교합니다."
 date: 2026-12-30 06:38:00 +0900
 categories: ["오픈소스 추천"]
-tags: ["오픈소스추천", "SystemDesign", "시스템설계", "면접준비", "Anki", "소프트웨어아키텍처"]
+tags: ["오픈소스추천", "시스템설계", "면접준비", "Anki", "소프트웨어아키텍처"]
 image:
   path: /images/system-design-primer-2026-12-30.png
   alt: "donnemartin/system-design-primer 대표 이미지 — 지구본(CDN 엣지)에서 화살표가 그려진 로드 밸런서 상자로 이어지고, 여러 대의 애플리케이션 서버, 컨베이어 벨트 모양의 메시지 큐, 데이터베이스 원통, 캐시 칩, 톱니바퀴 워커 장비가 파스텔 색 연결선으로 이어진 시스템 설계 아키텍처 개념 일러스트(텍스트 없음)"

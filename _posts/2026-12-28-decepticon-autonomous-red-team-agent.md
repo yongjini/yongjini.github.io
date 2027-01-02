@@ -4,7 +4,7 @@ title: "[오픈소스 추천] Decepticon — 인가된 레드팀을 위한 자�
 description: "인가된 레드팀을 위한 자율 해킹 에이전트. 킬체인별 전문 에이전트, Kali 샌드박스 격리, RoE 기계 강제, XBOW 102/104(98.08%), 설치법과 v2.2.2·v3.0.0 로드맵, 텔레메트리·법적 주의점까지 정리합니다."
 date: 2026-12-28 06:34:00 +0900
 categories: ["오픈소스 추천"]
-tags: ["오픈소스추천", "Decepticon", "레드팀", "침투테스트", "AI보안", "자율에이전트"]
+tags: ["오픈소스추천", "Decepticon", "레드티밍", "침투테스트", "AI보안", "자율에이전트"]
 image:
   path: /images/decepticon-banner.png
   alt: "Decepticon 대표 배너 — 검은 배경에 돋보기로 벌레를 들여다보는 보라색 도마뱀 로고와 붉은 DECEPTICON 타이포그래피"

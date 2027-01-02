@@ -374,7 +374,7 @@ CTA 1차 심사에서 한국 기업 **174개사가 231개(58.0%)** 를 수상했
 - [삼성전자 C랩 15개사 참가 (연합뉴스, 2026-12-29)](https://www.yna.co.kr/view/AKR20261229043500003)
 - [LG Global Newsroom: LG Electronics to Showcase "Life's Good. Where Physical AI Moves Life Forward" at CES 2027 (2026-12-01)](https://www.lg.com/global/newsroom/news/corporate/lg-electronics-to-showcase-lifes-good-where-physical-ai-moves-life-forward-at-ces-2027/)
 - [LG전자 뉴스룸: CES 2027 피지컬 AI 비전 소개 (2026-12-01)](https://www.lge.co.kr/story/newsroom/236255)
-- [LG전자 뉴스룸: CES 2027 | LG Global](https://www.lg.com/global/ces2027/)
+- [LG전자 CES 2027 공식 페이지 — LG Global](https://www.lg.com/global/ces2027/)
 - [LG이노텍: CES 2027서 피지컬 AI 시대 여는 혁신 솔루션 공개 (2026-12-21)](https://www.lg.co.kr/media/release/30909)
 - [LG디스플레이: '로봇 얼굴', CES 간다 (2026-12-14)](https://www.lg.co.kr/media/release/30887)
 - [현대자동차그룹 뉴스룸: 기아, CES 2027 참가…PBV·로보틱스 아우르는 미래 모빌리티 비전 제시 (2026-12-21)](https://www.hyundaimotorgroup.com/ko/news/kia-ces-2027-pbv-robotics-future-mobility-vision)

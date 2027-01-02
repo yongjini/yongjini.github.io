@@ -365,7 +365,7 @@ SkillSpector는 스킬 폴더를 **실행하지 않고** 위험 패턴을 찾는
 
 - nono의 `security-model.mdx`는 **"프로필과 명령 정책은 신뢰하는 구성이고, 프로필은 보안에 민감한 코드"** 라고 말합니다. 명령 해석, 실행 가능 예외, 직접 실행 우회, 원시 자격증명, 넓은 파일시스템 허가, 관대한 승인 규칙이 모두 경계를 바꿉니다.
 - 레지스트리 팩은 Sigstore 출처(워크플로·Rekor)로 **검증되지만**, 그 팩이 **어떤 권한을 요청하는지**(예: `nolabs-ai/pi`는 `$HOME/.pi` r+w, `$HOME/.nvm/`·`$HOME/.agents/skills` 읽기, `auth.openai.com` 열기, `Workdir ReadWrite`)를 `nono profile show`·`diff`로 **눈으로 확인**하고 쓰세요.
-- `--dry-run`은 **팩 검증을 건너뜁니다**(실측 출력: "Skipping pack verification on --dry-run"). 미리 보기 결과를 실제 실행의 보증으로 오해하지 마세요.
+- `--dry-run`은 **팩 검증을 건너뜁니다**(실측 출력: `Skipping pack verification on --dry-run`). 미리 보기 결과를 실제 실행의 보증으로 오해하지 마세요.
 - `--trust-override`·`--bypass-protection`은 편의 기능이지만 **경계를 넓히는 스위치**입니다. 프로필·스크립트에 남기지 말고 일회성으로만 쓰세요.
 
 ### 4. 공개 보안 권고가 17건 — 최신 버전을 쓰고, 최신 권고를 읽어라

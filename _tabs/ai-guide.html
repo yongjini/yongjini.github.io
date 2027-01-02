@@ -1,0 +1,27 @@
+---
+layout: page
+title: AI 법령·가이드
+icon: fas fa-scale-balanced
+order: 11
+permalink: /category/ai-guide/
+---
+<p class="category-intro">국내외 <strong>AI 관련 공식 법령·가이드라인</strong>을 기관별로 정리해 원문 링크와 함께 모아 두는 곳입니다. AI 기본법·시행령과 과기정통부 고시, 금융위·금감원·금융보안원, KISA, 개인정보위·국정원, 그리고 NIST·OWASP·EU AI Act까지 — 공개된 공식 문서의 핵심 요약과 실무 체크리스트를 다룹니다.</p>
+
+{% assign category_posts = site.categories['AI 법령·가이드'] %}
+{% unless category_posts %}{% assign category_posts = "" | split: "" %}{% endunless %}
+{% assign category_posts = category_posts | sort: "date" | reverse %}
+<div class="category-list">
+  {% for post in category_posts %}
+  <article class="category-item">
+    {% assign post_image = post.image.path | default: post.image %}
+    {% if post_image %}
+    <a class="category-thumb" href="{{ site.baseurl }}{{ post.url }}"><img src="{{ site.baseurl }}{{ post_image }}" alt="{{ post.title }}" /></a>
+    {% endif %}
+    <div class="category-info">
+      <h2><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h2>
+      <p class="category-meta">{{ post.date | date: "%Y년 %m월 %d일" }}</p>
+      <p class="category-summary">{{ post.content | strip_html | normalize_whitespace | truncate: 140 }}</p>
+    </div>
+  </article>
+  {% endfor %}
+</div>

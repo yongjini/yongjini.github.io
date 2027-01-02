@@ -1,7 +1,7 @@
 ---
 title: 소개
 icon: fas fa-info-circle
-order: 13
+order: 14
 ---
 
 안녕하세요, **호호아빠**입니다.
@@ -20,6 +20,7 @@ order: 13
 - **오픈소스 추천**: 써 볼 만한 오픈소스 프로젝트를 골라 기능·설치법·보안 주의점까지 정리한 소개 글
 - **무료 학습**: 돈을 내지 않고 들을 수 있는 무료 강의·자기계발 사이트를 공식 정보로 팩트체크해 소개하는 글
 - **게임 개발**: 무료 3D 캐릭터·게임 UI 레퍼런스, MCP로 연결하는 게임 개발 도구, AI와 함께 만든 미니게임 제작 기록
+- **AI 법령·가이드**: AI 기본법·과기정통부 고시, 금융위·금감원·금융보안원, KISA, 개인정보위·국정원·NIST·OWASP·EU AI Act 등 공식 AI 법령·가이드 요약
 
 ### 글 모아 보기
 
@@ -34,6 +35,7 @@ order: 13
 - [오픈소스 추천]({{ site.baseurl }}/category/github-picks/)
 - [무료 학습]({{ site.baseurl }}/category/free-learning/)
 - [게임 개발]({{ site.baseurl }}/category/game-dev/)
+- [AI 법령·가이드]({{ site.baseurl }}/category/ai-guide/)
 - [카테고리별 글]({{ site.baseurl }}/categories/)
 - [아카이브]({{ site.baseurl }}/archives/)
 
